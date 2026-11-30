@@ -449,8 +449,6 @@ https://live.radiooldies.ro:10888/stream
 https://stream4.srr.ro:8443/radio-oltenia
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Orion+91.7+FM&background=random&color=fff&size=128",Radio Orion 91.7 FM
 https://sonic2-rbx.cloud-center.ro/8070/stream
-#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Orion+FM+96.6&background=random&color=fff&size=128",Radio Orion FM 96.6
-https://cast.orionfm.ro/listen/orion/public.mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Petrecăretzu&background=random&color=fff&size=128",Radio Petrecăretzu
 http://live.radiopetrecaretzu.ro:8383/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Poema&background=random&color=fff&size=128",Radio Poema
