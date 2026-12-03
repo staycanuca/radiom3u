@@ -92,7 +92,7 @@ http://89.39.189.70:8000/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Gherla+FM&background=random&color=fff&size=128",Gherla FM
 http://89.39.189.52:8000/stream/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Go+FM&background=random&color=fff&size=128",Go FM
-https://live.gofm.ro:2000/stream/goFMro
+https://live.gofm.ro:2000/stream/goFMro/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Gold+FM+96.9&background=random&color=fff&size=128",Gold FM 96.9
 https://live.radiogoldfm.ro:8443/WP.mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Half+Is+Enough&background=random&color=fff&size=128",Half Is Enough
@@ -197,6 +197,8 @@ https://stream.mariaradio.ro/MRE
 https://nfm-s1.bit-ns.cloud/stream1
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=National+FM+91.7+FM&background=random&color=fff&size=128",National FM 91.7 FM
 https://asculta.nationalfm.ro:9102/nfm2
+#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=News+FM+Pascani&background=random&color=fff&size=128",News FM Pascani
+https://live.newspascani.com/newsfm
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Next+Radio&background=random&color=fff&size=128",Next Radio
 https://stream.nextradio.live/listen/nextradio/NextHD
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Nostalgia+Radio+90.2+FM&background=random&color=fff&size=128",Nostalgia Radio 90.2 FM
@@ -283,6 +285,8 @@ https://pro.radiobandit.ro/listen/bandit90/radio.mp3
 https://live.radiobrasov.ro/stream.mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+București+FM+98.3&background=random&color=fff&size=128",Radio București FM 98.3
 https://stream4.srr.ro:8443/bucuresti-fm
+#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Băilești+Oltenia&background=random&color=fff&size=128",Radio Băilești Oltenia
+https://asculta.radiobailesti.ro/bailestifm
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+CFM+92.9&background=random&color=fff&size=128",Radio CFM 92.9
 https://stream2.radiocfm.ro:8443/CFM
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Cafe&background=random&color=fff&size=128",Radio Cafe
@@ -625,6 +629,8 @@ https://cj.rve.ro/rvecj.mp3
 https://so.rve.ro/rveso.mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Vocea+Evangheliei+Targoviste&background=random&color=fff&size=128",Radio Vocea Evangheliei Targoviste
 https://tg.rve.ro/rvetg.mp3
+#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Vocea+Sperantei+-+Valeni,+Maramures&background=random&color=fff&size=128",Radio Vocea Sperantei - Valeni, Maramures
+https://voceasperanteimm.ro/listen/radio_vocea_sperantei_valeni_maramures/radio.mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Wish&background=random&color=fff&size=128",Radio Wish
 https://s101.radiolize.com/radio/8050/radio.mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+X+Net+Manele&background=random&color=fff&size=128",Radio X Net Manele
