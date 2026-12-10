@@ -299,8 +299,6 @@ https://radio.campusbuzau.ro:8443/CAMPUS.mp3
 https://stream.clever-host.ro/8014/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Clasic+FM+90.9&background=random&color=fff&size=128",Radio Clasic FM 90.9
 https://live.radioclasic.com/listen/radio_clasic_fm/live.mp3
-#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Click&background=random&color=fff&size=128",Radio Click
-https://live.radioclick.ro:8008/radio.mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Color+90.3+FM&background=random&color=fff&size=128",Radio Color 90.3 FM
 https://radiocolor.radioca.st/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Constanța&background=random&color=fff&size=128",Radio Constanța
@@ -375,12 +373,6 @@ https://play.webradio-hosting.com:8036/stream
 https://play.webradio-hosting.com:8002/stream/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+GMusic+Retro&background=random&color=fff&size=128",Radio GMusic Retro
 https://s9.webradio-hosting.com/proxy/rgmretro/stream
-#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+GMusic+Rock&background=random&color=fff&size=128",Radio GMusic Rock
-https://s9.webradio-hosting.com/proxy/rgmrock/stream
-#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+GMusic+Soft&background=random&color=fff&size=128",Radio GMusic Soft
-https://s9.webradio-hosting.com/proxy/rgmsoft/stream
-#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+GMusic+Trap&background=random&color=fff&size=128",Radio GMusic Trap
-https://s9.webradio-hosting.com/proxy/rgmtrap/stream/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Galaxy+100.6+FM&background=random&color=fff&size=128",Radio Galaxy 100.6 FM
 http://185.128.240.236:8000/galaxy
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Gangsta+Dance&background=random&color=fff&size=128",Radio Gangsta Dance
@@ -417,8 +409,6 @@ http://romaneasca.radioliberty.ro:7060/;
 http://oldies.radioliberty.ro:7790/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Liberty+Populara&background=random&color=fff&size=128",Radio Liberty Populara
 http://populara.radioliberty.ro:7780/;
-#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Liberty+Slagare&background=random&color=fff&size=128",Radio Liberty Slagare
-http://slagare.radioliberty.ro:7050/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Lipova&background=random&color=fff&size=128",Radio Lipova
 http://asculta.radiolipova.ro:1717/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+M+Plus+95.7&background=random&color=fff&size=128",Radio M Plus 95.7
@@ -557,6 +547,8 @@ http://asculta.radiotaraf.com:7100/;
 http://asculta.radiotaraf.ro:7100/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Tequila+100%+RO&background=random&color=fff&size=128",Radio Tequila 100% RO
 https://romaneasca.radiotequila.ro/8989/stream
+#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Tequila+Dance&background=random&color=fff&size=128",Radio Tequila Dance
+https://ssl.hostclean.ro/7000/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Tequila+Hip-Hop&background=random&color=fff&size=128",Radio Tequila Hip-Hop
 http://necenzurat.radiotequila.ro:7000/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Tequila+Petrecere&background=random&color=fff&size=128",Radio Tequila Petrecere
@@ -693,8 +685,6 @@ https://web.smartradio.ro:8443/smartnroll
 https://web.smartradio.ro:8443/smartaltro
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Smart+And+Groovy&background=random&color=fff&size=128",Smart And Groovy
 https://web.smartradio.ro:8443/smartgroovy
-#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Smart+Auto+Total&background=random&color=fff&size=128",Smart Auto Total
-https://web.smartradio.ro:8443/smartautototal
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Smart+Champs-Elysees&background=random&color=fff&size=128",Smart Champs-Elysees
 https://web.smartradio.ro:8443/smartchampselysees
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Smart+Christmas&background=random&color=fff&size=128",Smart Christmas
