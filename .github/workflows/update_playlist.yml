@@ -42,6 +42,11 @@ jobs:
           LOGO_DEV_TOKEN: ${{ secrets.LOGO_DEV_TOKEN }}
         run: python radio-broser-search.py
 
+      # Romanian streams from junguler's collection (github.com/junguler/m3u-radio-music-playlists)
+      - name: Run junguler Fetcher
+        continue-on-error: true
+        run: python junguler.py
+
       # A failed validation (e.g. the runner's network is down) keeps yesterday's files
       # instead of stopping the other playlist or committing an empty list.
       - name: Validate Radio Browser Playlist
@@ -51,6 +56,10 @@ jobs:
       - name: Validate Radio Garden Playlist
         continue-on-error: true
         run: python validate_m3u.py "Romania.m3u"
+
+      - name: Validate junguler Playlist
+        continue-on-error: true
+        run: python validate_m3u.py "junguler - Romania.m3u"
 
       - name: Commit and Push changes
         run: |
