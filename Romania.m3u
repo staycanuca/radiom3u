@@ -303,6 +303,8 @@ https://radio.campusbuzau.ro:8443/CAMPUS.mp3
 https://stream.clever-host.ro/8014/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Clasic+FM+90.9&background=random&color=fff&size=128",Radio Clasic FM 90.9
 https://live.radioclasic.com/listen/radio_clasic_fm/live.mp3
+#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Click&background=random&color=fff&size=128",Radio Click
+https://live.radioclick.ro:8008/radio.mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Color+90.3+FM&background=random&color=fff&size=128",Radio Color 90.3 FM
 https://radiocolor.radioca.st/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Constan%C8%9Ba&background=random&color=fff&size=128",Radio Constanța
@@ -343,10 +345,14 @@ https://radio.emaramures.ro/live
 https://stream.radiojar.com/fp5c3fgbyzzuv
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Eldad&background=random&color=fff&size=128",Radio Eldad
 https://c40.radioboss.fm:8170/eldad.aac
+#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Energy+Cugir+87.9+FM&background=random&color=fff&size=128",Radio Energy Cugir 87.9 FM
+https://sonicssl.namehost.ro/8790/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+FIX+99.8&background=random&color=fff&size=128",Radio FIX 99.8
 http://89.137.76.149:8000/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Fain+%26+Simplu&background=random&color=fff&size=128",Radio Fain & Simplu
 http://zuicast.digitalag.ro:9420/fainsisimplu
+#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+FanFM-RO&background=random&color=fff&size=128",Radio FanFM-RO
+https://asculta.ascultatare.ro:8585/stream/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Filadelfia&background=random&color=fff&size=128",Radio Filadelfia
 https://asculta.radiofiladelfia.ro:7000/filadelfia_64.aac
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Filadelfia+Antiohia&background=random&color=fff&size=128",Radio Filadelfia Antiohia
@@ -399,6 +405,12 @@ https://s6.citrus3.com/stream/radiokibut
 http://live.adradio.ro:8894/128/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Liberty+Dance&background=random&color=fff&size=128",Radio Liberty Dance
 https://sonicssl.namehost.ro/1989/stream
+#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Liberty+Oldies&background=random&color=fff&size=128",Radio Liberty Oldies
+http://oldies.radioliberty.ro:7790/;
+#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Liberty+Populara&background=random&color=fff&size=128",Radio Liberty Populara
+http://populara.radioliberty.ro:7780/;
+#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Liberty+Slagare&background=random&color=fff&size=128",Radio Liberty Slagare
+http://slagare.radioliberty.ro:7050/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Lipova&background=random&color=fff&size=128",Radio Lipova
 http://asculta.radiolipova.ro:1717/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+M+Plus+95.7&background=random&color=fff&size=128",Radio M Plus 95.7
@@ -459,8 +471,6 @@ https://stream.clever-host.ro/8008/stream
 http://5.2.168.107:8000/live.mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Rena%C8%99terea&background=random&color=fff&size=128",Radio Renașterea
 https://cast1.asurahosting.com/proxy/arhiepis/stream
-#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Romance+21&background=random&color=fff&size=128",Radio Romance 21
-https://stream.rcast.net/200392
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Romania+Junior&background=random&color=fff&size=128",Radio Romania Junior
 http://89.238.227.6:8036/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Romania+Muzical+97.6+FM&background=random&color=fff&size=128",Radio Romania Muzical 97.6 FM
@@ -527,6 +537,8 @@ https://ssl.asculta.live:8310/;
 http://media.gds.ro:8500/128.mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Super+-+Dance&background=random&color=fff&size=128",Radio Super - Dance
 https://asculta.radiosuper.ro/dance
+#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Super+-+Manele&background=random&color=fff&size=128",Radio Super - Manele
+https://asculta.radiosuper.ro/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Super+-+Party&background=random&color=fff&size=128",Radio Super - Party
 https://asculta.radiosuper.ro/party
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+TRIB&background=random&color=fff&size=128",Radio TRIB
@@ -539,6 +551,8 @@ http://asculta.radiotaraf.ro:7100/;
 https://romaneasca.radiotequila.ro/8989/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Tequila+Hip-Hop&background=random&color=fff&size=128",Radio Tequila Hip-Hop
 http://necenzurat.radiotequila.ro:7000/;
+#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Tequila+Manele&background=random&color=fff&size=128",Radio Tequila Manele
+https://ssl.servereradio.ro/7000/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Tequila+Petrecere&background=random&color=fff&size=128",Radio Tequila Petrecere
 https://petrecere.radiotequila.ro/7000/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Terra&background=random&color=fff&size=128",Radio Terra
@@ -761,6 +775,8 @@ https://live.westcityradio.ro:8443/aac
 https://asculta.whiteheaven.ro/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=YOU+FM+Romania&background=random&color=fff&size=128",YOU FM Romania
 https://sonic2-rbx.cloud-center.ro/8034/stream
+#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=ZC+Radio+-+Ziua+de+Cluj&background=random&color=fff&size=128",ZC Radio - Ziua de Cluj
+https://sonicssl.namehost.ro:8020/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=paprika+r%C3%A1di%C3%B3&background=random&color=fff&size=128",paprika rádió
 https://stream1.paprikaradio.ro/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=radio+SOME%C8%98&background=random&color=fff&size=128",radio SOMEȘ

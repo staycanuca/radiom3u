@@ -763,6 +763,8 @@ https://live4ro.antenaplay.ro/radiozu/radiozu-48000.m3u8
 http://asculta.radiolipova.ro:1717/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Ekklesia radio
 https://radio.sonicpanel.ro/8056/stream
+#EXTINF:-1 group-title="Romania" tvg-logo="",Super FM Brasov radio
+https://radio.sonicpanel.ro/8028/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Bailesti Oltenia radio
 https://asculta.radiobailesti.ro/bailestifm
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Flora TM - Timișoara radio
