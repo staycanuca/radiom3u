@@ -405,10 +405,6 @@ https://s6.citrus3.com/stream/radiokibut
 http://live.adradio.ro:8894/128/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Liberty+Dance&background=random&color=fff&size=128",Radio Liberty Dance
 https://sonicssl.namehost.ro/1989/stream
-#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Liberty+Oldies&background=random&color=fff&size=128",Radio Liberty Oldies
-http://oldies.radioliberty.ro:7790/;
-#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Liberty+Populara&background=random&color=fff&size=128",Radio Liberty Populara
-http://populara.radioliberty.ro:7780/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Liberty+Slagare&background=random&color=fff&size=128",Radio Liberty Slagare
 http://slagare.radioliberty.ro:7050/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Lipova&background=random&color=fff&size=128",Radio Lipova
@@ -537,8 +533,6 @@ https://ssl.asculta.live:8310/;
 http://media.gds.ro:8500/128.mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Super+-+Dance&background=random&color=fff&size=128",Radio Super - Dance
 https://asculta.radiosuper.ro/dance
-#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Super+-+Manele&background=random&color=fff&size=128",Radio Super - Manele
-https://asculta.radiosuper.ro/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Super+-+Party&background=random&color=fff&size=128",Radio Super - Party
 https://asculta.radiosuper.ro/party
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+TRIB&background=random&color=fff&size=128",Radio TRIB
@@ -549,10 +543,10 @@ http://asculta.radiotaraf.com:7100/;
 http://asculta.radiotaraf.ro:7100/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Tequila+100%25+RO&background=random&color=fff&size=128",Radio Tequila 100% RO
 https://romaneasca.radiotequila.ro/8989/stream
+#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Tequila+Dance&background=random&color=fff&size=128",Radio Tequila Dance
+https://ssl.hostclean.ro/7000/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Tequila+Hip-Hop&background=random&color=fff&size=128",Radio Tequila Hip-Hop
 http://necenzurat.radiotequila.ro:7000/;
-#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Tequila+Manele&background=random&color=fff&size=128",Radio Tequila Manele
-https://ssl.servereradio.ro/7000/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Tequila+Petrecere&background=random&color=fff&size=128",Radio Tequila Petrecere
 https://petrecere.radiotequila.ro/7000/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Terra&background=random&color=fff&size=128",Radio Terra
@@ -589,8 +583,6 @@ https://live.radiotrinitas.ro:8003/;stream.nsv
 https://servidor38-3.brlogic.com:7206/live
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Turda+107.7+FM&background=random&color=fff&size=128",Radio Turda 107.7 FM
 https://live.aftech.ro/listen/radio_turda/radio.mp3
-#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+T%C3%A2rgu+Jiu+97.8+FM&background=random&color=fff&size=128",Radio Târgu Jiu 97.8 FM
-https://stream.radiotargujiu.ro/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+USV&background=random&color=fff&size=128",Radio USV
 http://live2.usv.ro:8000/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Unu&background=random&color=fff&size=128",Radio Unu

@@ -77,8 +77,6 @@ https://dl.dropboxusercontent.com/s/scu6zf89qc0wu11/RadioCEAW.mp3
 http://www.radiocondor.ro:6303/
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Damici
 http://ssl.radios.show:8004/stream
-#EXTINF:-1 group-title="Romania" tvg-logo="",Radio Domeldo Movie
-http://cast5.servcast.net:3006/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Doxologia
 https://doxologia.ro/radio/radio_doxologia.pls
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Filadelfia Romania (Calitate medie)
@@ -219,8 +217,6 @@ http://eu2.fastcast4u.com:3438/stream.nsv
 https://s2.radio.co/sce9d4eadd/listen
 #EXTINF:-1 group-title="Romania" tvg-logo="",Space FM Romania
 https://spacefm.live/radio/8000/spacefm128
-#EXTINF:-1 group-title="Romania" tvg-logo="",Radio Domeldo Live
-http://185.105.4.53:3000/
 #EXTINF:-1 group-title="Romania" tvg-logo="",Zona Libera Raptz
 https://listen.radioking.com/radio/41620/stream/78175
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Unique Romania
@@ -589,8 +585,6 @@ https://live.radiocafe.ro:8443/live.aac
 http://live3.radiopopular.ro:8888/
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Costesti Arges
 https://play.wrhradios.com/8024/stream
-#EXTINF:-1 group-title="Romania" tvg-logo="",Radio Doina
-http://185.105.4.53:3000/stream.mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Expert
 http://radioexpert.servemp3.com:8000/stream.nsv
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Filadelfia Christmas
@@ -639,8 +633,6 @@ http://megahitpopular.zapto.org:9000/
 http://89.39.189.21:8889/
 #EXTINF:-1 group-title="Romania" tvg-logo="",RVE Viena pentru mobil
 http://s3.free-shoutcast.com:18202/
-#EXTINF:-1 group-title="Romania" tvg-logo="",LOUDCITY.FM
-http://185.105.4.53:3006/
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Blue Romania
 https://asculta.muzicaok.de:8002/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Certitudinea
@@ -839,8 +831,6 @@ http://interpretul.radiofolclorbuzaufm.ro:8910/stream
 https://radio.duxradio.ro/8002/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Vocea Creștinilor radio
 https://listen.radioking.com/radio/494884/stream/551902
-#EXTINF:-1 group-title="Romania" tvg-logo="",RadioHot radio
-https://asculta.muzicaok.de:10991/
 #EXTINF:-1 group-title="Romania" tvg-logo="",My Love Radio
 https://asculta.muzicaok.de/mylove2021/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Flo Manele radio
@@ -1181,8 +1171,6 @@ https://welove90slive.radionoise.ro:9090/stream
 https://c32.radioboss.fm:8440/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Noise Romania
 https://live.radionoise.ro:9100/stream
-#EXTINF:-1 group-title="Romania" tvg-logo="",Radio Domeldo Movie
-http://185.105.4.53:3006/stream.mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="",90s 3NeRgY&ReMiX Radio
 https://strw3.openstream.co/861?aw_0_1st.collectionid%3D6850%26stationId%3D6850%26publisherId%3D885%26k%3D1793103272
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Crestin Aripi Spre Cer International
@@ -1599,10 +1587,6 @@ http://mp3.radiopopular.ro:7777/;
 http://live.radiofiladelfia.ro/christmas_24.aac
 #EXTINF:-1 group-title="Romania" tvg-logo="",077radio
 http://strw3.openstream.co/264?aw_0_1st.collectionid%3D377%26stationId%3D377%26publisherId%3D84%26k%3D1793103597
-#EXTINF:-1 group-title="Romania" tvg-logo="",Radio Domeldo Live
-http://185.105.4.53:3000/;stream.mp3
-#EXTINF:-1 group-title="Romania" tvg-logo="",Radio Domeldo Movie
-http://185.105.4.53:3006/;stream.mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio City Rádió
 http://live.city-radio.ro:8800/;stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Crestin Aripi Spre Cer Popular
@@ -2301,8 +2285,6 @@ http://s33.myradiostream.com:16150
 http://asculta.radioxnet.ro:8888/stream/1/
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Crestin Aripi Spre Cer Instrumental
 http://aripisprecer.ro:8135/
-#EXTINF:-1 group-title="Romania" tvg-logo="",Radio Domeldo Movie
-http://185.105.4.53:3006/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Gangsta Dance Romania
 http://dance.radiogangsta.ro:8800/listen.pls
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Party Bucuresti

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22",
+ "checked": "2026-12-23",
  "source": "Romania.m3u",
  "stations": {
   "http://162.244.80.32:6700/;stream.mp3": {
@@ -362,22 +362,10 @@
    "ok_since": "2026-12-19",
    "type": "Audio"
   },
-  "http://oldies.radioliberty.ro:7790/;": {
-   "name": "Radio Liberty Oldies",
-   "ok": true,
-   "ok_since": "2026-12-22",
-   "type": "Audio"
-  },
   "http://online.funfm.ro:8000/funfm.mp3": {
    "name": "Fun FM 87.6",
    "ok": true,
    "ok_since": "2026-12-19",
-   "type": "Audio"
-  },
-  "http://populara.radioliberty.ro:7780/;": {
-   "name": "Radio Liberty Populara",
-   "ok": true,
-   "ok_since": "2026-12-22",
    "type": "Audio"
   },
   "http://radio2.tirek.hu:8000/agnusradio": {
@@ -548,12 +536,6 @@
    "name": "Radio Super - Party",
    "ok": true,
    "ok_since": "2026-12-21",
-   "type": "Audio"
-  },
-  "https://asculta.radiosuper.ro/stream": {
-   "name": "Radio Super - Manele",
-   "ok": true,
-   "ok_since": "2026-12-22",
    "type": "Audio"
   },
   "https://asculta.whiteheaven.ro/stream": {
@@ -1386,14 +1368,14 @@
    "type": "Audio"
   },
   "https://pro.radiobandit.ro/listen/bandit/128.aac": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-19",
    "name": "Radio Bandit",
    "ok": false,
    "reason": "HTTP 403"
   },
   "https://pro.radiobandit.ro/listen/bandit90/radio.mp3": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-19",
    "name": "Radio Bandit - 90s",
    "ok": false,
@@ -1747,6 +1729,12 @@
    "ok_since": "2026-12-19",
    "type": "Audio"
   },
+  "https://ssl.hostclean.ro/7000/stream": {
+   "name": "Radio Tequila Dance",
+   "ok": true,
+   "ok_since": "2026-12-23",
+   "type": "Audio"
+  },
   "https://ssl.omegahost.ro/8000/stream": {
    "name": "Radio 1 Manele",
    "ok": true,
@@ -1799,12 +1787,6 @@
    "name": "Jurnal FM 92",
    "ok": true,
    "ok_since": "2026-12-19",
-   "type": "Audio"
-  },
-  "https://ssl.servereradio.ro/7000/stream": {
-   "name": "Radio Tequila Manele",
-   "ok": true,
-   "ok_since": "2026-12-22",
    "type": "Audio"
   },
   "https://stream.adradio.ro/8412": {
@@ -1898,12 +1880,6 @@
    "ok_since": "2026-12-19",
    "type": "Audio"
   },
-  "https://stream.radiotargujiu.ro/stream": {
-   "name": "Radio Târgu Jiu 97.8 FM",
-   "ok": true,
-   "ok_since": "2026-12-22",
-   "type": "Audio"
-  },
   "https://stream.regioradio.info:8000/radio.mp3": {
    "name": "Régió Rádió",
    "ok": true,
@@ -1984,45 +1960,40 @@
    "type": "Audio"
   },
   "https://stream2.radiotransilvania.ro/BaiaMare": {
-   "fail_streak": 2,
+   "fail_streak": 3,
    "failing_since": "2026-12-21",
-   "kept_by_grace": true,
    "name": "Radio Transilvania 106.1 FM",
    "ok": false,
    "reason": "HTTP 429",
    "worked_before": true
   },
   "https://stream2.radiotransilvania.ro/Bistrita": {
-   "fail_streak": 2,
+   "fail_streak": 3,
    "failing_since": "2026-12-21",
-   "kept_by_grace": true,
    "name": "Radio Transilvania 94.1 FM",
    "ok": false,
    "reason": "HTTP 429",
    "worked_before": true
   },
   "https://stream2.radiotransilvania.ro/Cluj": {
-   "fail_streak": 2,
+   "fail_streak": 3,
    "failing_since": "2026-12-21",
-   "kept_by_grace": true,
    "name": "Radio Transilvania 94.5 FM",
    "ok": false,
    "reason": "HTTP 429",
    "worked_before": true
   },
   "https://stream2.radiotransilvania.ro/Ludus": {
-   "fail_streak": 2,
+   "fail_streak": 3,
    "failing_since": "2026-12-21",
-   "kept_by_grace": true,
    "name": "Radio Transilvania FM 100.4",
    "ok": false,
    "reason": "HTTP 429",
    "worked_before": true
   },
   "https://stream2.radiotransilvania.ro/Medias": {
-   "fail_streak": 2,
+   "fail_streak": 3,
    "failing_since": "2026-12-21",
-   "kept_by_grace": true,
    "name": "Radio Transilvania 97.2 FM",
    "ok": false,
    "reason": "HTTP 429",
@@ -2035,27 +2006,24 @@
    "type": "Audio"
   },
   "https://stream2.radiotransilvania.ro/Oradea": {
-   "fail_streak": 2,
+   "fail_streak": 3,
    "failing_since": "2026-12-21",
-   "kept_by_grace": true,
    "name": "Radio Transilvania FM 97.2",
    "ok": false,
    "reason": "HTTP 429",
    "worked_before": true
   },
   "https://stream2.radiotransilvania.ro/SatuMare": {
-   "fail_streak": 2,
+   "fail_streak": 3,
    "failing_since": "2026-12-21",
-   "kept_by_grace": true,
    "name": "Radio Transilvania 99 FM",
    "ok": false,
    "reason": "HTTP 429",
    "worked_before": true
   },
   "https://stream2.radiotransilvania.ro/Zalau": {
-   "fail_streak": 2,
+   "fail_streak": 3,
    "failing_since": "2026-12-21",
-   "kept_by_grace": true,
    "name": "Radio Transilvania 94.6 FM",
    "ok": false,
    "reason": "HTTP 429",
@@ -2280,11 +2248,13 @@
    "type": "Audio"
   },
   "https://web.smartradio.ro:8443/smartaltro": {
+   "fail_streak": 1,
+   "failing_since": "2026-12-23",
+   "kept_by_grace": true,
    "name": "Smart AltRo",
-   "ok": true,
-   "ok_since": "2026-12-20",
-   "ssl_warning": "incomplete certificate chain",
-   "type": "Audio"
+   "ok": false,
+   "reason": "SSL: incomplete certificate chain",
+   "worked_before": true
   },
   "https://web.smartradio.ro:8443/smartautototal": {
    "name": "Smart Auto Total",
@@ -2294,7 +2264,7 @@
    "type": "Audio"
   },
   "https://web.smartradio.ro:8443/smartchampselysees": {
-   "fail_streak": 1,
+   "fail_streak": 2,
    "failing_since": "2026-12-22",
    "kept_by_grace": true,
    "name": "Smart Champs-Elysees",
@@ -2310,11 +2280,13 @@
    "type": "Audio"
   },
   "https://web.smartradio.ro:8443/smartfusion": {
+   "fail_streak": 1,
+   "failing_since": "2026-12-23",
+   "kept_by_grace": true,
    "name": "Smart The Fusion",
-   "ok": true,
-   "ok_since": "2026-12-19",
-   "ssl_warning": "incomplete certificate chain",
-   "type": "Audio"
+   "ok": false,
+   "reason": "SSL: incomplete certificate chain",
+   "worked_before": true
   },
   "https://web.smartradio.ro:8443/smartgroovy": {
    "name": "Smart And Groovy",
@@ -2331,7 +2303,7 @@
    "type": "Audio"
   },
   "https://web.smartradio.ro:8443/smartmove": {
-   "fail_streak": 1,
+   "fail_streak": 2,
    "failing_since": "2026-12-22",
    "kept_by_grace": true,
    "name": "Smart Move",
@@ -2340,20 +2312,20 @@
    "worked_before": true
   },
   "https://web.smartradio.ro:8443/smartnroll": {
-   "name": "Smart 'N' Roll",
-   "ok": true,
-   "ok_since": "2026-12-20",
-   "ssl_warning": "incomplete certificate chain",
-   "type": "Audio"
-  },
-  "https://web.smartradio.ro:8443/smartontrend": {
    "fail_streak": 1,
-   "failing_since": "2026-12-22",
+   "failing_since": "2026-12-23",
    "kept_by_grace": true,
-   "name": "Smart On Trend",
+   "name": "Smart 'N' Roll",
    "ok": false,
    "reason": "SSL: incomplete certificate chain",
    "worked_before": true
+  },
+  "https://web.smartradio.ro:8443/smartontrend": {
+   "name": "Smart On Trend",
+   "ok": true,
+   "ok_since": "2026-12-23",
+   "ssl_warning": "incomplete certificate chain",
+   "type": "Audio"
   },
   "https://web.smartradio.ro:8443/smartoxfordstreet": {
    "name": "Smart Oxford Street",
@@ -2370,11 +2342,13 @@
    "type": "Audio"
   },
   "https://web.smartradio.ro:8443/smartsoundtrack": {
+   "fail_streak": 1,
+   "failing_since": "2026-12-23",
+   "kept_by_grace": true,
    "name": "Smart On Soundtrack",
-   "ok": true,
-   "ok_since": "2026-12-19",
-   "ssl_warning": "incomplete certificate chain",
-   "type": "Audio"
+   "ok": false,
+   "reason": "SSL: incomplete certificate chain",
+   "worked_before": true
   },
   "https://web.smartradio.ro:8443/smartstreet": {
    "name": "Smart Street",
@@ -2409,6 +2383,6 @@
    "type": "Audio"
   }
  },
- "total": 392,
- "working": 379
+ "total": 388,
+ "working": 372
 }
