@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23",
+ "checked": "2026-12-24",
  "source": "junguler - Romania.m3u",
  "stations": {
   "http://12.stmip.net:8956/stream": {
@@ -9,35 +9,35 @@
    "type": "Audio"
   },
   "http://142.132.213.6:8010/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio GMusic - RGM Colinde",
    "ok": false,
    "reason": "Timeout"
   },
   "http://142.132.213.6:8020/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio GMusic - RGM Retro",
    "ok": false,
    "reason": "Timeout"
   },
   "http://142.132.213.6:8030/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio GMusic - RGM Rock",
    "ok": false,
    "reason": "Timeout"
   },
   "http://142.132.213.6:8040/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio GMusic - RGM Soft",
    "ok": false,
    "reason": "Timeout"
   },
   "http://142.132.213.6:8504/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio DJ ONE (the OnlyTrance4U)",
    "ok": false,
@@ -86,16 +86,22 @@
    "type": "Audio"
   },
   "http://18093.live.streamtheworld.com/SP_R3639920_SC": {
+   "fail_streak": 1,
+   "failing_since": "2026-12-24",
+   "kept_by_grace": true,
    "name": "Radio Proton – Ploieşti – RO-PH",
-   "ok": true,
-   "ok_since": "2026-12-20",
-   "type": "Audio"
+   "ok": false,
+   "reason": "HTTP 503",
+   "worked_before": true
   },
   "http://18213.live.streamtheworld.com/SAM05AAC080_SC": {
+   "fail_streak": 1,
+   "failing_since": "2026-12-24",
+   "kept_by_grace": true,
    "name": "Fun FM 87.6",
-   "ok": true,
-   "ok_since": "2026-12-20",
-   "type": "Audio"
+   "ok": false,
+   "reason": "HTTP 503",
+   "worked_before": true
   },
   "http://18303.live.streamtheworld.com/SAM05AAC080_SC": {
    "name": "Funky Radio",
@@ -104,7 +110,7 @@
    "type": "Audio"
   },
   "http://185.105.4.53:3000/": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "failing_since": "2026-12-21",
    "name": "Radio Domeldo Live",
    "ok": false,
@@ -112,7 +118,7 @@
    "worked_before": true
   },
   "http://185.105.4.53:3000/;stream.mp3": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "failing_since": "2026-12-21",
    "name": "Radio Domeldo Live",
    "ok": false,
@@ -120,7 +126,7 @@
    "worked_before": true
   },
   "http://185.105.4.53:3000/stream.mp3": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "failing_since": "2026-12-21",
    "name": "Radio Doina",
    "ok": false,
@@ -128,7 +134,7 @@
    "worked_before": true
   },
   "http://185.105.4.53:3006/": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "failing_since": "2026-12-21",
    "name": "LOUDCITY.FM",
    "ok": false,
@@ -136,7 +142,7 @@
    "worked_before": true
   },
   "http://185.105.4.53:3006/;stream.mp3": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "failing_since": "2026-12-21",
    "name": "Radio Domeldo Movie",
    "ok": false,
@@ -144,7 +150,7 @@
    "worked_before": true
   },
   "http://185.105.4.53:3006/stream": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "failing_since": "2026-12-21",
    "name": "Radio Domeldo Movie",
    "ok": false,
@@ -152,7 +158,7 @@
    "worked_before": true
   },
   "http://185.105.4.53:3006/stream.mp3": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "failing_since": "2026-12-21",
    "name": "Radio Domeldo Movie",
    "ok": false,
@@ -172,7 +178,7 @@
    "type": "Audio"
   },
   "http://188.27.233.177:8080": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Star FM Sebes",
    "ok": false,
@@ -191,18 +197,18 @@
    "type": "Audio"
   },
   "http://212.200.230.50:1935/rns3/treciprogram/livestream/stream.m3u8": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "RTV - Radio Novi Sad 3",
    "ok": false,
    "reason": "Playlist entries dead (HTTP 404)"
   },
   "http://212.200.230.50:1935/rns3/treciprogram/livestream/stream.m3u8?n=69cd1efc7db7a6cedd6d": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "RTV - Radio Novi Sad 3",
    "ok": false,
-   "reason": "Playlist entries dead (Playlist entries dead (HTTP 404))"
+   "reason": "Playlist entries dead (HTTP 404)"
   },
   "http://212.56.220.74:8000/RecordMD": {
    "name": "Radio Record Moldova",
@@ -217,7 +223,7 @@
    "type": "Audio"
   },
   "http://21633.live.streamtheworld.com/OWR_INTERNATIONAL_ADP/HLS/playlist.m3u8": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "One World Radio",
    "ok": false,
@@ -284,10 +290,13 @@
    "type": "Audio"
   },
   "http://54.37.75.26:8000/": {
+   "fail_streak": 1,
+   "failing_since": "2026-12-24",
+   "kept_by_grace": true,
    "name": "Radio Blue-City",
-   "ok": true,
-   "ok_since": "2026-12-20",
-   "type": "Audio"
+   "ok": false,
+   "reason": "Connection refused",
+   "worked_before": true
   },
   "http://54.39.28.158:8066/": {
    "name": "A-Tentat",
@@ -566,7 +575,7 @@
    "type": "Audio"
   },
   "http://89.39.189.73:8000/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Work From Home Radio – Cluj-Napoca – RO-CJ",
    "ok": false,
@@ -945,7 +954,7 @@
    "type": "Audio"
   },
   "http://asculta.radiooldies.ro:9200/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Oldies Romania",
    "ok": false,
@@ -1114,9 +1123,8 @@
    "type": "Audio"
   },
   "http://asculta.radioveseliafolclor.com:8232/?n=a63cab65e01653364b4c": {
-   "fail_streak": 2,
+   "fail_streak": 3,
    "failing_since": "2026-12-22",
-   "kept_by_grace": true,
    "name": "Radio Veselia Folclor",
    "ok": false,
    "reason": "Timeout",
@@ -1153,7 +1161,7 @@
    "type": "Audio"
   },
   "http://audio-edge-hy4wy.blr.d.radiomast.io/66f238bb-8b61-4196-a8c3-28aea07235e8": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Bistrita FM",
    "ok": false,
@@ -1190,7 +1198,7 @@
    "type": "Audio"
   },
   "http://cast5.servcast.net:3006/stream": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "failing_since": "2026-12-21",
    "name": "Radio Domeldo Movie",
    "ok": false,
@@ -1204,13 +1212,16 @@
    "type": "Audio"
   },
   "http://club-fantasy-hub.ro:8000/": {
+   "fail_streak": 1,
+   "failing_since": "2026-12-24",
+   "kept_by_grace": true,
    "name": "Club Fantasy Hub",
-   "ok": true,
-   "ok_since": "2026-12-20",
-   "type": "Audio"
+   "ok": false,
+   "reason": "Connection refused",
+   "worked_before": true
   },
   "http://colinde.capitalfm.ro:8020/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Capital Fm Colinde",
    "ok": false,
@@ -1253,14 +1264,14 @@
    "type": "Audio"
   },
   "http://cristim84.radi0.im:8000/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Hitz Station Cluj Napoca",
    "ok": false,
    "reason": "DNS: domain not found"
   },
   "http://cristim84.radi0.im:8000/stream.nsv": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Work From Home radio",
    "ok": false,
@@ -1297,27 +1308,24 @@
    "type": "Audio"
   },
   "http://dance.radiotraditional.ro:9100/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Traditional Dance",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "http://dreamfm.dtech.ro:9220/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Better FM",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "http://dreamfm.dtech.ro:9220/dreamfm": {
-   "fail_streak": 2,
-   "failing_since": "2026-12-22",
-   "kept_by_grace": true,
    "name": "Dream FM 92.2 radio",
-   "ok": false,
-   "reason": "HTTP 404",
-   "worked_before": true
+   "ok": true,
+   "ok_since": "2026-12-24",
+   "type": "Audio"
   },
   "http://dreamsiteradiocp2.com:8002/": {
    "name": "Radio Maria 87.7-102.2 FM radio",
@@ -1362,14 +1370,14 @@
    "type": "Audio"
   },
   "http://etno.capitalfm.ro:7000/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Capital FM – Bucharest – RO-B",
    "ok": false,
    "reason": "Timeout"
   },
   "http://etno.capitalfm.ro:7000/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Capital FM Populara",
    "ok": false,
@@ -1394,7 +1402,7 @@
    "type": "Audio"
   },
   "http://evcast01.mediacp.eu/somesradio": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Somes 96.6 FM",
    "ok": false,
@@ -1449,14 +1457,14 @@
    "type": "Audio"
   },
   "http://listen.radiooldies.ro:9200/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Oldies Romania",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "http://listen.radiooldies.ro:9200/?n=b0d3ba36c235144d0293": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Oldies Romania",
    "ok": false,
@@ -1511,7 +1519,7 @@
    "type": "Audio"
   },
   "http://live.cozyfm.ro:8000/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Cozy FM – RO",
    "ok": false,
@@ -1992,14 +2000,14 @@
    "type": "Audio"
   },
   "http://live.radionoise.ro:9100/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Noise",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "http://live.radionoise.ro:9100/?n=38c6e986e0f76659fb7e": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Noise",
    "ok": false,
@@ -2162,7 +2170,7 @@
    "type": "Audio"
   },
   "http://live.radiotop.ro:8000/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio TimiBanat Popular",
    "ok": false,
@@ -2175,13 +2183,10 @@
    "type": "Playlist (m3u)"
   },
   "http://live.radiotrapanele.ro:8132/stream": {
-   "fail_streak": 1,
-   "failing_since": "2026-12-23",
-   "kept_by_grace": true,
    "name": "Radio Trapanele",
-   "ok": false,
-   "reason": "Timeout",
-   "worked_before": true
+   "ok": true,
+   "ok_since": "2026-12-24",
+   "type": "Audio"
   },
   "http://live.radiotrinitas.ro:8000/": {
    "name": "Radio Transilvania Cluj Napoca",
@@ -2202,7 +2207,7 @@
    "type": "Audio"
   },
   "http://live.romanfm.ro:8000/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Roman FM",
    "ok": false,
@@ -2455,7 +2460,7 @@
    "type": "Audio"
   },
   "http://myradiostream.com/NoMansLand": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "nomanslandradio",
    "ok": false,
@@ -2516,7 +2521,7 @@
    "type": "Audio"
   },
   "http://onlineradiobox.com/ping/es.vip": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Vip FM",
    "ok": false,
@@ -2631,22 +2636,31 @@
    "type": "Audio"
   },
   "http://radio.club-fantasy-hub.ro:8000/": {
+   "fail_streak": 1,
+   "failing_since": "2026-12-24",
+   "kept_by_grace": true,
    "name": "Alien Club Fantasy",
-   "ok": true,
-   "ok_since": "2026-12-20",
-   "type": "Audio"
+   "ok": false,
+   "reason": "Connection refused",
+   "worked_before": true
   },
   "http://radio.club-fantasy-hub.ro:8000/?n=16ab9f38559eed2fb4f5": {
+   "fail_streak": 1,
+   "failing_since": "2026-12-24",
+   "kept_by_grace": true,
    "name": "Alien Club Fantasy",
-   "ok": true,
-   "ok_since": "2026-12-20",
-   "type": "Audio"
+   "ok": false,
+   "reason": "Connection refused",
+   "worked_before": true
   },
   "http://radio.club-fantasy-hub.ro:8000/stream/1/": {
+   "fail_streak": 1,
+   "failing_since": "2026-12-24",
+   "kept_by_grace": true,
    "name": "ACF – Alien Club Fantasy – RO",
-   "ok": true,
-   "ok_since": "2026-12-20",
-   "type": "Audio"
+   "ok": false,
+   "reason": "Connection refused",
+   "worked_before": true
   },
   "http://radio.mediacp.eu/stream/radiosomes": {
    "name": "radio SOMEȘ",
@@ -2691,10 +2705,13 @@
    "type": "Audio"
   },
   "http://radio1manele.no-ip.org:8000/listen.pls?sid=1\\u0026title=RADIO%2": {
+   "fail_streak": 1,
+   "failing_since": "2026-12-24",
+   "kept_by_grace": true,
    "name": "Radio 1 Manele",
-   "ok": true,
-   "ok_since": "2026-12-20",
-   "type": "Playlist (pls)"
+   "ok": false,
+   "reason": "Timeout",
+   "worked_before": true
   },
   "http://radioalertmanele.zapto.org:8888/": {
    "name": "Radio Alert Manele",
@@ -2883,14 +2900,14 @@
    "type": "Audio"
   },
   "http://rvstm.ro:8000/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Vocea Speranţei (RVS)",
    "ok": false,
    "reason": "HTTP 401"
   },
   "http://rvstm.ro:8000/?type=http&nocache=30133": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Vocea Sperantei Timisoara",
    "ok": false,
@@ -2915,7 +2932,7 @@
    "type": "Audio"
   },
   "http://s2.radio.co/s57984e821/listen.m3u": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Flora TM – Timişoara – RO-TM",
    "ok": false,
@@ -2952,7 +2969,7 @@
    "type": "Audio"
   },
   "http://s3.radio.co/s6c0a773ad/listen": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Ciresari",
    "ok": false,
@@ -3049,7 +3066,7 @@
    "type": "Audio"
   },
   "http://ssl.radios.show/8016/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Blaj",
    "ok": false,
@@ -3068,7 +3085,7 @@
    "type": "Audio"
   },
   "http://ssl.radios.show:8016/stream/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Plusz Fm",
    "ok": false,
@@ -3117,7 +3134,7 @@
    "type": "Audio"
   },
   "http://stream.capitalfm.ro:8020/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Capital FM",
    "ok": false,
@@ -3322,7 +3339,7 @@
    "type": "Audio"
   },
   "http://web.archive.org/web/20251213210420if_/http://mp3.radiopopular.ro:7777/index.html?sid=1": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Popular (Arhiva) (1)",
    "ok": false,
@@ -3365,21 +3382,21 @@
    "type": "Audio"
   },
   "http://www.radiolive247.ro/stream/listen.m3u": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Live247 – Bucharest – RO-B",
    "ok": false,
    "reason": "Playlist entries dead (DNS: domain not found)"
   },
   "http://www.rvstm.ro:8000/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Vocea Sperantei Timisoara",
    "ok": false,
    "reason": "HTTP 401"
   },
   "http://xmaslive.radionoise.ro:9150/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Noise XMAS",
    "ok": false,
@@ -3398,40 +3415,58 @@
    "type": "Audio"
   },
   "https://14223.live.streamtheworld.com/WCSYFMAAC.aac": {
+   "fail_streak": 1,
+   "failing_since": "2026-12-24",
+   "kept_by_grace": true,
    "name": "Cozy FM",
-   "ok": true,
-   "ok_since": "2026-12-20",
-   "type": "Audio"
+   "ok": false,
+   "reason": "HTTP 503",
+   "worked_before": true
   },
   "https://18093.live.streamtheworld.com/SP_R3639920_SC": {
+   "fail_streak": 1,
+   "failing_since": "2026-12-24",
+   "kept_by_grace": true,
    "name": "Radio Pro Music",
-   "ok": true,
-   "ok_since": "2026-12-20",
-   "type": "Audio"
+   "ok": false,
+   "reason": "HTTP 503",
+   "worked_before": true
   },
   "https://18093.live.streamtheworld.com/SP_R3639920_SC?dist=onlineradiobox": {
+   "fail_streak": 1,
+   "failing_since": "2026-12-24",
+   "kept_by_grace": true,
    "name": "Radio Proton",
-   "ok": true,
-   "ok_since": "2026-12-20",
-   "type": "Audio"
+   "ok": false,
+   "reason": "HTTP 503",
+   "worked_before": true
   },
   "https://18213.live.streamtheworld.com/SAM05AAC080.mp3": {
+   "fail_streak": 1,
+   "failing_since": "2026-12-24",
+   "kept_by_grace": true,
    "name": "Urban Sunsets",
-   "ok": true,
-   "ok_since": "2026-12-20",
-   "type": "Audio"
+   "ok": false,
+   "reason": "HTTP 503",
+   "worked_before": true
   },
   "https://18213.live.streamtheworld.com/SAM05AAC080.mp3?dist=onlineradiobox": {
+   "fail_streak": 1,
+   "failing_since": "2026-12-24",
+   "kept_by_grace": true,
    "name": "Funky Radio",
-   "ok": true,
-   "ok_since": "2026-12-20",
-   "type": "Audio"
+   "ok": false,
+   "reason": "HTTP 503",
+   "worked_before": true
   },
   "https://18213.live.streamtheworld.com/SAM05AAC080_SC": {
+   "fail_streak": 1,
+   "failing_since": "2026-12-24",
+   "kept_by_grace": true,
    "name": "Funky Radio",
-   "ok": true,
-   "ok_since": "2026-12-20",
-   "type": "Audio"
+   "ok": false,
+   "reason": "HTTP 503",
+   "worked_before": true
   },
   "https://18303.live.streamtheworld.com/SAM05AAC080_SC": {
    "name": "Radio Efekt",
@@ -3464,42 +3499,52 @@
    "type": "Audio"
   },
   "https://28933.live.streamtheworld.com/OWR_INTERNATIONAL_ADP?n=3492825ce58e7704415e": {
-   "fail_streak": 1,
-   "failing_since": "2026-12-23",
-   "kept_by_grace": true,
    "name": "One World Radio",
-   "ok": false,
-   "reason": "Not audio (application/flv)",
-   "worked_before": true
+   "ok": true,
+   "ok_since": "2026-12-24",
+   "type": "Audio"
   },
   "https://29327.live.streamtheworld.com/SP_R3639920_SC": {
+   "fail_streak": 1,
+   "failing_since": "2026-12-24",
+   "kept_by_grace": true,
    "name": "Radio Proton",
-   "ok": true,
-   "ok_since": "2026-12-20",
-   "type": "Audio"
+   "ok": false,
+   "reason": "HTTP 503",
+   "worked_before": true
   },
   "https://29327.live.streamtheworld.com/SP_R3639920_SC?dist=onlineradiobox": {
+   "fail_streak": 1,
+   "failing_since": "2026-12-24",
+   "kept_by_grace": true,
    "name": "Radio Proton radio",
-   "ok": true,
-   "ok_since": "2026-12-20",
-   "type": "Audio"
+   "ok": false,
+   "reason": "HTTP 503",
+   "worked_before": true
   },
   "https://29333.live.streamtheworld.com/OWR_INTERNATIONAL.mp3": {
+   "fail_streak": 1,
+   "failing_since": "2026-12-24",
+   "kept_by_grace": true,
    "name": "Tomorrowland One World Radio",
-   "ok": true,
-   "ok_since": "2026-12-20",
-   "type": "Audio"
+   "ok": false,
+   "reason": "HTTP 503",
+   "worked_before": true
   },
   "https://29344.live.streamtheworld.com/OWR_INTERNATIONAL.mp3": {
+   "fail_streak": 1,
+   "failing_since": "2026-12-24",
+   "kept_by_grace": true,
    "name": "Tomorrowland One World Radio",
-   "ok": true,
-   "ok_since": "2026-12-20",
-   "type": "Audio"
+   "ok": false,
+   "reason": "HTTP 503",
+   "worked_before": true
   },
   "https://a4.asurahosting.com:7000/stream": {
    "name": "Whiteheaven Radio",
    "ok": true,
    "ok_since": "2026-12-20",
+   "ssl_warning": "certificate expired",
    "type": "Audio"
   },
   "https://a5.asurahosting.com:7120/radio.mp3": {
@@ -3545,14 +3590,14 @@
    "type": "Audio"
   },
   "https://adas.erdelyimagyarradio.eu:8443/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Erdélyi Magyar Rádió",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://adradio.ro/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Doctor FM Romania",
    "ok": false,
@@ -3601,7 +3646,7 @@
    "type": "Audio"
   },
   "https://asculta.ascultatare.ro/8002/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Alegria 2021",
    "ok": false,
@@ -3668,7 +3713,7 @@
    "type": "Audio"
   },
   "https://asculta.muzicaok.de/radioactiv/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Activ Romania",
    "ok": false,
@@ -3693,7 +3738,7 @@
    "type": "Audio"
   },
   "https://asculta.muzicaok.de/radiodrastick/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "RadioDrastick",
    "ok": false,
@@ -3706,14 +3751,14 @@
    "type": "Audio"
   },
   "https://asculta.muzicaok.de:10980/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "RadioDrastick",
    "ok": false,
    "reason": "Timeout"
   },
   "https://asculta.muzicaok.de:10991/": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "failing_since": "2026-12-21",
    "name": "RadioHot radio",
    "ok": false,
@@ -3733,7 +3778,7 @@
    "type": "Audio"
   },
   "https://asculta.muzicaok.de:8014/stream?icy=http": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "RadioDrastick radio",
    "ok": false,
@@ -3764,7 +3809,7 @@
    "type": "Audio"
   },
   "https://asculta.muzicaok.de:8042/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Nova Mix",
    "ok": false,
@@ -3783,7 +3828,7 @@
    "type": "Audio"
   },
   "https://asculta.muzicaok.de:8060/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "StarFmRomania2022 radio",
    "ok": false,
@@ -3874,13 +3919,10 @@
    "type": "Audio"
   },
   "https://asculta.superfmradio.ro:9720/stream?n=e226c3a070896f827722": {
-   "fail_streak": 2,
-   "failing_since": "2026-12-22",
-   "kept_by_grace": true,
    "name": "Super FM Prahova",
-   "ok": false,
-   "reason": "Timeout",
-   "worked_before": true
+   "ok": true,
+   "ok_since": "2026-12-24",
+   "type": "Audio"
   },
   "https://asfmonair-masterasfm.radioca.st/stream": {
    "name": "Radio AS",
@@ -3967,7 +4009,7 @@
    "type": "Audio"
   },
   "https://baladafm.ro/index.php/asculta-on-line-balada-fm": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Balada Bistrita",
    "ok": false,
@@ -4058,7 +4100,7 @@
    "type": "Audio"
   },
   "https://cdn-embed.tunein.com/resources/media/blank.mp3": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Transilvania Cluj",
    "ok": false,
@@ -4083,7 +4125,7 @@
    "type": "Audio"
   },
   "https://chilloutlive.radionoise.ro:9040/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Noise Chillout",
    "ok": false,
@@ -4096,14 +4138,14 @@
    "type": "Audio"
   },
   "https://cloud.radiosonicpanel.ro/7099/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio IngeriFM – Bucuresti – RO-B",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://cloud.radiosonicpanel.ro/7877/stream": {
-   "fail_streak": 1,
+   "fail_streak": 2,
    "failing_since": "2026-12-23",
    "kept_by_grace": true,
    "name": "Radio Ardeal Fm Chat (Colinde in timpul sarbatorilor de iarna)",
@@ -4130,14 +4172,14 @@
    "type": "Audio"
   },
   "https://cloud.radiosonicpanel.ro/8022/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Rock And More",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://cloud.radiosonicpanel.ro/8022/stream?n=8cc0dd1a5f68fcaf0c07": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Rock And More",
    "ok": false,
@@ -4360,7 +4402,7 @@
    "type": "Playlist (pls)"
   },
   "https://doxologia.ro/radio/radio_doxologia_psaltica.pls": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Doxologia Psaltică – Bucharest – RO-B",
    "ok": false,
@@ -4427,14 +4469,14 @@
    "type": "Audio"
   },
   "https://fhhalle.streamabc.net/fhhal-890workout-mp3-128-3377645": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "89.0 RTL Workout Listen live",
    "ok": false,
    "reason": "InvalidSchema"
   },
   "https://fps3.listen2myradio.com:2199/listen.php?ip=109.169.23.124&port=9447&type=s1": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Squad Radio Floresti",
    "ok": false,
@@ -4501,7 +4543,7 @@
    "type": "Audio"
   },
   "https://halo.streamerr.co/listen/italiavera/stream.mp3": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Antenna Web Costanza Radio",
    "ok": false,
@@ -4604,21 +4646,21 @@
    "type": "Audio"
   },
   "https://ivm.antenaplay.ro/liveaudio/radiodor/playlist.m3u8": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Dor",
    "ok": false,
    "reason": "Playlist entries dead (HTTP 404)"
   },
   "https://ivm.antenaplay.ro/liveaudio/radioromantic/playlist.m3u8": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Taraf Romania",
    "ok": false,
    "reason": "Playlist entries dead (HTTP 404)"
   },
   "https://ivm.antenaplay.ro/liveaudio/radiozu/playlist.m3u8": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Zu – 100.6 FM – Eforie Nord – RO-CT",
    "ok": false,
@@ -4637,7 +4679,7 @@
    "type": "Audio"
   },
   "https://listen.blacklotusmusic.life/stream/main": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "BlackLoTuS Music",
    "ok": false,
@@ -4656,7 +4698,7 @@
    "type": "Audio"
   },
   "https://listen.radioking.com/radio/380248/stream/431281": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Kibuț",
    "ok": false,
@@ -4675,7 +4717,7 @@
    "type": "Audio"
   },
   "https://listen.radioking.com/radio/466691/stream/522239": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Alfie Radio",
    "ok": false,
@@ -5174,7 +5216,7 @@
    "type": "Audio"
   },
   "https://live.radioanisoara.ro:8080/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Anișoara Radio",
    "ok": false,
@@ -5199,7 +5241,7 @@
    "type": "HLS"
   },
   "https://live.radiobrasov.ro/server": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Braşov Listen live",
    "ok": false,
@@ -5398,7 +5440,7 @@
    "type": "Audio"
   },
   "https://live.radiofiladelfia.ro/?n=5d2053fa9710e017888c": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Filadelfia Romania Calitate mica",
    "ok": false,
@@ -5411,7 +5453,7 @@
    "type": "Audio"
   },
   "https://live.radiofiladelfia.ro/antiohia_128.aac?n=66975ed809e6f1223282": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Filadelfia Antiohia",
    "ok": false,
@@ -5448,7 +5490,7 @@
    "type": "Audio"
   },
   "https://live.radiofiladelfia.ro/special_128.aac?n=223b2c13f0560e8a9a73": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Filadelfia Special",
    "ok": false,
@@ -5846,55 +5888,58 @@
    "type": "Audio"
   },
   "https://live4ro.antenaplay.ro/radiozu/radiozu-48000.m3u8": {
+   "fail_streak": 1,
+   "failing_since": "2026-12-24",
+   "kept_by_grace": true,
    "name": "Radio ZU radio",
-   "ok": true,
-   "ok_since": "2026-12-20",
-   "type": "Audio"
+   "ok": false,
+   "reason": "Playlist entries dead (HTTP 502)",
+   "worked_before": true
   },
   "https://live7digi.antenaplay.ro/radiodor/radiodor-48000.m3u8": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio DOR Romania",
    "ok": false,
    "reason": "HTTP 404"
   },
   "https://live7digi.antenaplay.ro/radiodor/radiodor-48000.m3u8?n=374549bc0012a29ba60b": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio DOR Romania",
    "ok": false,
    "reason": "HTTP 404"
   },
   "https://live7digi.antenaplay.ro/radioromantic/radioromantic-48000.m3u8": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Romantic FM",
    "ok": false,
    "reason": "HTTP 404"
   },
   "https://live7digi.antenaplay.ro/radioromantic/radioromantic.m3u8": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Romantic FM",
    "ok": false,
    "reason": "HTTP 404"
   },
   "https://live7digi.antenaplay.ro/radiozu/radiozu-48000.m3u8": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio ZU",
    "ok": false,
    "reason": "HTTP 404"
   },
   "https://live7digi.antenaplay.ro/radiozu/radiozu-48000.m3u8?n=2ea4bcd399e701f46a8e": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio ZU!",
    "ok": false,
    "reason": "HTTP 404"
   },
   "https://live7digi.antenaplay.ro/radiozu/radiozu.m3u8": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio ZU",
    "ok": false,
@@ -6015,7 +6060,7 @@
    "type": "Audio"
   },
   "https://mscp1.gazduireradio.ro:1230/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "RadioPlay Dance Romania",
    "ok": false,
@@ -6118,7 +6163,7 @@
    "type": "Audio"
   },
   "https://partylive.radionoise.ro:9160/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Noise Party",
    "ok": false,
@@ -6155,7 +6200,7 @@
    "type": "Audio"
   },
   "https://play.discomix.ro/cp/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Disco Mix",
    "ok": false,
@@ -6198,7 +6243,7 @@
    "type": "Audio"
   },
   "https://play.wrhradios.com/8042/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "RadioFly",
    "ok": false,
@@ -6313,7 +6358,7 @@
    "type": "Audio"
   },
   "https://radio.ascultatare.ro/1474/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Banateanu – RO",
    "ok": false,
@@ -6338,7 +6383,7 @@
    "type": "Audio"
   },
   "https://radio.ascultatare.ro/8006/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Bass Romania radio",
    "ok": false,
@@ -6357,7 +6402,7 @@
    "type": "Audio"
   },
   "https://radio.ascultatare.ro/8018/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio DCMedia",
    "ok": false,
@@ -6370,7 +6415,7 @@
    "type": "Audio"
   },
   "https://radio.ascultatare.ro/8032/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio21Fm",
    "ok": false,
@@ -6383,14 +6428,14 @@
    "type": "Audio"
   },
   "https://radio.ascultatare.ro/8068/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio ConectFM Romania",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://radio.ascultatare.ro/8072/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Show Time HD",
    "ok": false,
@@ -6409,21 +6454,21 @@
    "type": "Audio"
   },
   "https://radio.ascultatare.ro/8698/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "FanFm Manele",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://radio.ascultatare.ro/ro/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Wanda România",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://radio.ascultatare.ro:10987/stream?icy=http": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio LoveM",
    "ok": false,
@@ -6526,7 +6571,7 @@
    "type": "Audio"
   },
   "https://radio.rodnuk.com/hls/radio_damblagii/live.m3u8": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Damblagii",
    "ok": false,
@@ -6569,7 +6614,7 @@
    "type": "Audio"
   },
   "https://radio.sonicpanel.ro/8036/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Mellomania",
    "ok": false,
@@ -6630,16 +6675,13 @@
    "type": "Audio"
   },
   "https://radio.sonicpanel.ro/8102/stream": {
-   "fail_streak": 2,
-   "failing_since": "2026-12-22",
-   "kept_by_grace": true,
    "name": "Radio Balkan Romania",
-   "ok": false,
-   "reason": "HTML page instead of audio",
-   "worked_before": true
+   "ok": true,
+   "ok_since": "2026-12-24",
+   "type": "Audio"
   },
   "https://radio.sonicpanel.ro/8104/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "RadioGoogleVirtual Manele Hit",
    "ok": false,
@@ -6700,7 +6742,7 @@
    "type": "Audio"
   },
   "https://radio.sonicpanel.ro/8910/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Folclor Buzau FM",
    "ok": false,
@@ -6713,28 +6755,28 @@
    "type": "Audio"
   },
   "https://radio.sonicpanel.ro/9786/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Intexfm Etno",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://radio.sonicpanel.ro/radio25/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio25 Romania",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://radio.sonicpanel.ro/radiodream/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio RoDream",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://radio.sonicpanel.ro/radiomanea/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Manea Romania",
    "ok": false,
@@ -6778,7 +6820,7 @@
    "type": "Audio"
   },
   "https://radio.trecator.ro/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Trecător România",
    "ok": false,
@@ -6815,14 +6857,14 @@
    "type": "Audio"
   },
   "https://radio21.streamabc.net/radio21-hannover-mp3-128-5395665?sABC=62qsor60%230%23n1q3r9p0565319rn1668125372481084%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiodeskey:1658830432": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Best Fm",
    "ok": false,
    "reason": "InvalidSchema"
   },
   "https://radio21.streamabc.net/radio21-hannover-mp3-128-5395665?sABC=6544q05o%230%23o23o9299sspqrpn66p1q16024866265r%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiodeskey:1699008603": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio 21 Fm",
    "ok": false,
@@ -6853,14 +6895,14 @@
    "type": "Audio"
   },
   "https://radiochisinau.md/hls/RChisinau.m3u8": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Moldova HQ",
    "ok": false,
    "reason": "Playlist entries dead (HTTP 400)"
   },
   "https://radiodeea.nxthost.com/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Deea",
    "ok": false,
@@ -6909,7 +6951,7 @@
    "type": "Audio"
   },
   "https://radiorenasterea.ro/live.pls?n=54351ef06e099a21f3dc": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Renaaterea Cluj",
    "ok": false,
@@ -7024,7 +7066,7 @@
    "type": "Audio"
   },
   "https://rockitradio.net/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "KOOL FM Romania",
    "ok": false,
@@ -7043,7 +7085,7 @@
    "type": "Audio"
   },
   "https://rtlberlin.streamabc.net/rtlb-spreeradioaktuell-mp3-128-4312070": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "105'5 Spreeradio Aktuell Listen live",
    "ok": false,
@@ -7057,14 +7099,14 @@
    "type": "HLS"
   },
   "https://s10.streamingcloud.online/stream/13664": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Goldies",
    "ok": false,
    "reason": "HTTP 502"
   },
   "https://s10.streamingcloud.online/stream/13664/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Goldies (Oldies)",
    "ok": false,
@@ -7083,7 +7125,7 @@
    "type": "Audio"
   },
   "https://s103.radiolize.com:8020/radio.mp3": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Marketescu Travel",
    "ok": false,
@@ -7174,7 +7216,7 @@
    "type": "Audio"
   },
   "https://s3.radio.co/s6c0a773ad/listen": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Ciresarii",
    "ok": false,
@@ -7253,7 +7295,7 @@
    "type": "Audio"
   },
   "https://s45.radiolize.com/radio/8060/radio.mp3": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Marketescu Rap&Trap",
    "ok": false,
@@ -7296,7 +7338,7 @@
    "type": "Audio"
   },
   "https://s7.yesstreaming.net:8062/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio 90 Hit",
    "ok": false,
@@ -7327,7 +7369,7 @@
    "type": "Audio"
   },
   "https://securestreams5.autopo.st:1888/listen.pls": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Ortodox",
    "ok": false,
@@ -7358,14 +7400,14 @@
    "type": "Audio"
   },
   "https://sonic.cloudstreaming.eu/8144/;": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Ceibo Blanco FM",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://sonic.globalstream.pro:10945//live": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "LokaFm Manele",
    "ok": false,
@@ -7378,35 +7420,35 @@
    "type": "Audio"
   },
   "https://sonic1-rbx.cloud-center.ro/8002/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Disco Mix radio",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://sonic1-rbx.cloud-center.ro/8008/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio HITONE",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://sonic1-rbx.cloud-center.ro/8010/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Fir",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://sonic1-rbx.cloud-center.ro/8010/stream?n=a9cd7af56babd2b9eff0": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio FIR",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://sonic1-rbx.cloud-center.ro/8018/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Best Dance Radio",
    "ok": false,
@@ -7419,63 +7461,63 @@
    "type": "Audio"
   },
   "https://sonic1-rbx.cloud-center.ro/8036/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Manele Fiță de Fiță",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://sonic1-rbx.cloud-center.ro/8038/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio IntexFM Manele",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://sonic1-rbx.cloud-center.ro/8040/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Intexfm Dance",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://sonic1-rbx.cloud-center.ro/8046/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Alpimur",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://sonic1-rbx.cloud-center.ro/8048/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio IntexFM Dance",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://sonic1-rbx.cloud-center.ro/8054/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "PoeTunes Radio",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://sonic1-rbx.cloud-center.ro/8058/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Foxy Radio",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://sonic1-rbx.cloud-center.ro/8070/stream?n=f28be329be1f4946d4ab": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Orion FM 91.7",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://sonic1-rbx.cloud-center.ro/9972/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "One Vibe Radio",
    "ok": false,
@@ -7614,7 +7656,7 @@
    "type": "Audio"
   },
   "https://sonicssl.namehost.ro/8232/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Veselia Folclor",
    "ok": false,
@@ -7633,7 +7675,7 @@
    "type": "Audio"
   },
   "https://sonicssl.namehost.ro/8735/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "FLOARE DE LOTUS 2",
    "ok": false,
@@ -7766,7 +7808,7 @@
    "type": "Audio"
   },
   "https://ssl.asculta.live/8110/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Glasul Nordului 2 radio",
    "ok": false,
@@ -7779,7 +7821,7 @@
    "type": "Audio"
   },
   "https://ssl.asculta.live/8288/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Life Fm",
    "ok": false,
@@ -7822,7 +7864,7 @@
    "type": "Audio"
   },
   "https://ssl.asculta.live:8288/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Cuvântul Vieții",
    "ok": false,
@@ -7847,19 +7889,19 @@
    "type": "Audio"
   },
   "https://ssl.omegahost.ro/8020/stream": {
-   "fail_streak": 1,
-   "failing_since": "2026-12-23",
-   "kept_by_grace": true,
    "name": "Radio Capital FM Romania",
+   "ok": true,
+   "ok_since": "2026-12-24",
+   "type": "Audio"
+  },
+  "https://ssl.omegahost.ro/8050/stream": {
+   "fail_streak": 1,
+   "failing_since": "2026-12-24",
+   "kept_by_grace": true,
+   "name": "Radio Party Bucuresti",
    "ok": false,
    "reason": "HTTP 404",
    "worked_before": true
-  },
-  "https://ssl.omegahost.ro/8050/stream": {
-   "name": "Radio Party Bucuresti",
-   "ok": true,
-   "ok_since": "2026-12-23",
-   "type": "Audio"
   },
   "https://ssl.omegahost.ro/8066/stream": {
    "name": "Radio AtentatFm",
@@ -7916,7 +7958,7 @@
    "type": "Audio"
   },
   "https://ssl.radios.show/8002/?n=a7a938ff4641a74bd007": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Leordeni Fm 106,8",
    "ok": false,
@@ -7935,14 +7977,14 @@
    "type": "Audio"
   },
   "https://ssl.radios.show/8006/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Costi",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://ssl.radios.show/8008/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Virgin Radio (Radio 21)",
    "ok": false,
@@ -7955,7 +7997,7 @@
    "type": "Audio"
   },
   "https://ssl.radios.show/8008/?1622280331508": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Glasul Nordului 2",
    "ok": false,
@@ -7974,28 +8016,28 @@
    "type": "Audio"
   },
   "https://ssl.radios.show/8016/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Blaj radio",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://ssl.radios.show/8016/stream?n=bddd561dc2e977a538a0": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Blaj 96.2",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://ssl.radios.show/8018/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Sound Four You radio",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://ssl.radios.show/8022/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Xtream",
    "ok": false,
@@ -8008,28 +8050,28 @@
    "type": "Audio"
   },
   "https://ssl.radios.show/8034/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Sunrise Radio",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://ssl.radios.show/8036/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio PowerFM Romania",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://ssl.radios.show/8038/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Luceafar",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://ssl.radios.show/8046/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Motan Romania",
    "ok": false,
@@ -8042,14 +8084,14 @@
    "type": "Audio"
   },
   "https://ssl.radios.show/8052/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Glasul Nordului 2",
    "ok": false,
    "reason": "HTML page instead of audio"
   },
   "https://ssl.radios.show/8282/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Leordeni FM 106.8",
    "ok": false,
@@ -8200,7 +8242,7 @@
    "type": "Audio"
   },
   "https://stream.clever-host.ro/8032/stream": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "theRebel Radio",
    "ok": false,
@@ -8387,7 +8429,7 @@
    "type": "Audio"
   },
   "https://streaming.brol.tech/rtfmlounge": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Dance RO",
    "ok": false,
@@ -8622,14 +8664,14 @@
    "type": "Audio"
   },
   "https://stxt-audiostreaming.akamaized.net/hls/live/2117380/rr/master.m3u8": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio RTR",
    "ok": false,
    "reason": "HTTP 403"
   },
   "https://summerhitslive.radionoise.ro:9050/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Noise Summer Hits",
    "ok": false,
@@ -8678,7 +8720,7 @@
    "type": "Audio"
   },
   "https://trancelive.radionoise.ro:9060/": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Noise Trance",
    "ok": false,
@@ -8739,7 +8781,7 @@
    "type": "Audio"
   },
   "https://vimeo.com/features/livestreaming": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Music Channel",
    "ok": false,
@@ -8782,7 +8824,7 @@
    "type": "Audio"
   },
   "https://www.antena3.ro/live.php": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Antena 3",
    "ok": false,
@@ -8801,14 +8843,14 @@
    "type": "Playlist (pls)"
   },
   "https://www.mdifm.ro/listen_mdifm.pls": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "MDI FM",
    "ok": false,
    "reason": "Playlist entries dead (DNS: domain not found)"
   },
   "https://www.mdifm.ro/listen_mdifm.pls?n=9ba26f81870da988715d": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "MDI FM",
    "ok": false,
@@ -8881,7 +8923,7 @@
    "type": "Playlist (pls)"
   },
   "https://www.radiooldies.ro/listen.m3u": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-20",
    "name": "Radio Oldies Romania",
    "ok": false,
@@ -8925,5 +8967,5 @@
   }
  },
  "total": 1453,
- "working": 1278
+ "working": 1264
 }
