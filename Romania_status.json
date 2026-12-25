@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24",
+ "checked": "2026-12-25",
  "source": "Romania.m3u",
  "stations": {
   "http://162.244.80.32:6700/;stream.mp3": {
@@ -339,7 +339,7 @@
    "type": "Audio"
   },
   "http://media.gds.ro:8500/128.mp3": {
-   "fail_streak": 1,
+   "fail_streak": 2,
    "failing_since": "2026-12-24",
    "kept_by_grace": true,
    "name": "Radio Sud FM 97.4",
@@ -377,11 +377,12 @@
    "ok_since": "2026-12-19",
    "type": "Audio"
   },
-  "http://slagare.radioliberty.ro:7050/;": {
-   "name": "Radio Liberty Slagare",
-   "ok": true,
-   "ok_since": "2026-12-22",
-   "type": "Audio"
+  "http://rc.radiogaga.ro:8000/live?.mp3/;": {
+   "fail_streak": 1,
+   "failing_since": "2026-12-25",
+   "name": "Radio Gaga",
+   "ok": false,
+   "reason": "Timeout"
   },
   "http://stream.radio.ubbcluj.ro:8000/ubb.mp3": {
    "name": "UBB Radio",
@@ -1113,13 +1114,10 @@
    "type": "Audio"
   },
   "https://live.radiobarikada.ro:8000/stream": {
-   "fail_streak": 1,
-   "failing_since": "2026-12-24",
-   "kept_by_grace": true,
    "name": "Barikada Radio Station",
-   "ok": false,
-   "reason": "Timeout",
-   "worked_before": true
+   "ok": true,
+   "ok_since": "2026-12-25",
+   "type": "Audio"
   },
   "https://live.radiobrasov.ro/stream.mp3": {
    "name": "Radio Brasov FM 87.8",
@@ -1137,12 +1135,6 @@
    "name": "Radio Clasic FM 90.9",
    "ok": true,
    "ok_since": "2026-12-19",
-   "type": "Audio"
-  },
-  "https://live.radioclick.ro:8008/radio.mp3": {
-   "name": "Radio Click",
-   "ok": true,
-   "ok_since": "2026-12-22",
    "type": "Audio"
   },
   "https://live.radiodoina.ro/radiodoina.mp3": {
@@ -1374,14 +1366,14 @@
    "type": "Audio"
   },
   "https://pro.radiobandit.ro/listen/bandit/128.aac": {
-   "fail_streak": 6,
+   "fail_streak": 7,
    "failing_since": "2026-12-19",
    "name": "Radio Bandit",
    "ok": false,
    "reason": "HTTP 403"
   },
   "https://pro.radiobandit.ro/listen/bandit90/radio.mp3": {
-   "fail_streak": 6,
+   "fail_streak": 7,
    "failing_since": "2026-12-19",
    "name": "Radio Bandit - 90s",
    "ok": false,
@@ -1699,12 +1691,6 @@
    "ok_since": "2026-12-19",
    "type": "Audio"
   },
-  "https://sonicssl.namehost.ro:8020/stream": {
-   "name": "ZC Radio - Ziua de Cluj",
-   "ok": true,
-   "ok_since": "2026-12-22",
-   "type": "Audio"
-  },
   "https://spacefm.live/radio/8000/spacefm128": {
    "name": "Space FM Dance",
    "ok": true,
@@ -1733,12 +1719,6 @@
    "name": "Radio Star 90.2 FM",
    "ok": true,
    "ok_since": "2026-12-19",
-   "type": "Audio"
-  },
-  "https://ssl.hostclean.ro/7000/stream": {
-   "name": "Radio Tequila Dance",
-   "ok": true,
-   "ok_since": "2026-12-23",
    "type": "Audio"
   },
   "https://ssl.omegahost.ro/8000/stream": {
@@ -1808,10 +1788,13 @@
    "type": "Audio"
   },
   "https://stream.clever-host.ro/8008/stream": {
+   "fail_streak": 1,
+   "failing_since": "2026-12-25",
+   "kept_by_grace": true,
    "name": "Radio Regional",
-   "ok": true,
-   "ok_since": "2026-12-19",
-   "type": "Audio"
+   "ok": false,
+   "reason": "Timeout",
+   "worked_before": true
   },
   "https://stream.clever-host.ro/8014/stream": {
    "name": "Radio Chillescu",
@@ -1972,7 +1955,7 @@
    "type": "Audio"
   },
   "https://stream2.radiotransilvania.ro/BaiaMare": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-21",
    "name": "Radio Transilvania 106.1 FM",
    "ok": false,
@@ -1980,7 +1963,7 @@
    "worked_before": true
   },
   "https://stream2.radiotransilvania.ro/Bistrita": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-21",
    "name": "Radio Transilvania 94.1 FM",
    "ok": false,
@@ -1988,7 +1971,7 @@
    "worked_before": true
   },
   "https://stream2.radiotransilvania.ro/Cluj": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-21",
    "name": "Radio Transilvania 94.5 FM",
    "ok": false,
@@ -1996,7 +1979,7 @@
    "worked_before": true
   },
   "https://stream2.radiotransilvania.ro/Ludus": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-21",
    "name": "Radio Transilvania FM 100.4",
    "ok": false,
@@ -2004,7 +1987,7 @@
    "worked_before": true
   },
   "https://stream2.radiotransilvania.ro/Medias": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-21",
    "name": "Radio Transilvania 97.2 FM",
    "ok": false,
@@ -2018,7 +2001,7 @@
    "type": "Audio"
   },
   "https://stream2.radiotransilvania.ro/Oradea": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-21",
    "name": "Radio Transilvania FM 97.2",
    "ok": false,
@@ -2026,7 +2009,7 @@
    "worked_before": true
   },
   "https://stream2.radiotransilvania.ro/SatuMare": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-21",
    "name": "Radio Transilvania 99 FM",
    "ok": false,
@@ -2034,7 +2017,7 @@
    "worked_before": true
   },
   "https://stream2.radiotransilvania.ro/Zalau": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "failing_since": "2026-12-21",
    "name": "Radio Transilvania 94.6 FM",
    "ok": false,
@@ -2281,13 +2264,11 @@
    "type": "Audio"
   },
   "https://web.smartradio.ro:8443/smartforchristmas": {
-   "fail_streak": 1,
-   "failing_since": "2026-12-24",
-   "kept_by_grace": true,
    "name": "Smart Christmas",
-   "ok": false,
-   "reason": "SSL: incomplete certificate chain",
-   "worked_before": true
+   "ok": true,
+   "ok_since": "2026-12-25",
+   "ssl_warning": "incomplete certificate chain",
+   "type": "Audio"
   },
   "https://web.smartradio.ro:8443/smartfusion": {
    "name": "Smart The Fusion",
@@ -2339,13 +2320,11 @@
    "type": "Audio"
   },
   "https://web.smartradio.ro:8443/smartrave": {
-   "fail_streak": 1,
-   "failing_since": "2026-12-24",
-   "kept_by_grace": true,
    "name": "Smart Rave",
-   "ok": false,
-   "reason": "SSL: incomplete certificate chain",
-   "worked_before": true
+   "ok": true,
+   "ok_since": "2026-12-25",
+   "ssl_warning": "incomplete certificate chain",
+   "type": "Audio"
   },
   "https://web.smartradio.ro:8443/smartsoundtrack": {
    "name": "Smart On Soundtrack",
@@ -2387,6 +2366,6 @@
    "type": "Audio"
   }
  },
- "total": 389,
- "working": 375
+ "total": 386,
+ "working": 373
 }
