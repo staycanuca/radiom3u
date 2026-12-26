@@ -533,8 +533,6 @@ http://89.39.189.53:8000/
 https://radio.ascultatare.ro/8058/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Center Deejay Radio
 https://stream.djradio.ro/listen/dj_radio_romania/aac
-#EXTINF:-1 group-title="Romania" tvg-logo="",Club Fantasy Hub
-http://club-fantasy-hub.ro:8000/
 #EXTINF:-1 group-title="Romania" tvg-logo="",Cozy FM
 https://live.cozyfm.ro:8010/live
 #EXTINF:-1 group-title="Romania" tvg-logo="",Crazy Radio
@@ -577,8 +575,6 @@ https://bzone.radioca.st/stream
 http://live.radiobandit.ro:8000/320.mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Beat
 https://sonicssl.namehost.ro/8500/stream
-#EXTINF:-1 group-title="Romania" tvg-logo="",Radio Blue-City
-http://54.37.75.26:8000/
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Cafe
 https://live.radiocafe.ro:8443/live.aac
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Calugareni FM
@@ -691,8 +687,6 @@ http://radiofanfmro.zapto.org:8585/stream
 http://stream.playmusicfm.info:9000
 #EXTINF:-1 group-title="Romania" tvg-logo="",Super FM – 93.8 FM – RO-BV
 https://live.superfm.ro/stream
-#EXTINF:-1 group-title="Romania" tvg-logo="",ACF – Alien Club Fantasy – RO
-http://radio.club-fantasy-hub.ro:8000/stream/1/
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Colinde Popular – Craiova – RO-DJ
 http://colinde.radiopopular.ro:8888
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Gosen Romania – Bucharest – RO-B
@@ -749,8 +743,6 @@ http://live2.radiovip.ro:8969
 http://radiototal.radioca.st/stream/
 #EXTINF:-1 group-title="Romania" tvg-logo="",RadioTaraf Romania
 http://asculta.radiotaraf.com:7100/stream
-#EXTINF:-1 group-title="Romania" tvg-logo="",Radio ZU radio
-https://live4ro.antenaplay.ro/radiozu/radiozu-48000.m3u8
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Lipova radio
 http://asculta.radiolipova.ro:1717/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Ekklesia radio
@@ -1015,8 +1007,6 @@ https://asculta.radiorfi.ro/live.aac
 http://mxii.go.ro:8090/
 #EXTINF:-1 group-title="Romania" tvg-logo="",24 House Radio
 https://strw3.openstream.co/1487?aw_0_1st.collectionid%3D4682%26stationId%3D4682%26publisherId%3D1511%26k%3D1793103198
-#EXTINF:-1 group-title="Romania" tvg-logo="",Alien Club Fantasy
-http://radio.club-fantasy-hub.ro:8000/
 #EXTINF:-1 group-title="Romania" tvg-logo="",Balcan Radio Manele
 https://sonic2-rbx.cloud-center.ro:8006/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Ballads by Rock Fm
@@ -1813,8 +1803,6 @@ https://strw3.openstream.co/861?aw_0_1st.collectionid%3D6850%26stationId%3D6850%
 https://strw3.openstream.co/861?aw_0_1st.collectionid%3D6850%26stationId%3D6850%26publisherId%3D885%26k%3D1793000496
 #EXTINF:-1 group-title="Romania" tvg-logo="",90XL by 077 Radio
 https://strw3.openstream.co/264?aw_0_1st.collectionid%3D377%26stationId%3D377%26publisherId%3D84%26k%3D1793000611
-#EXTINF:-1 group-title="Romania" tvg-logo="",Alien Club Fantasy
-http://radio.club-fantasy-hub.ro:8000/?n=16ab9f38559eed2fb4f5
 #EXTINF:-1 group-title="Romania" tvg-logo="",Ambiento Radio
 https://strw3.openstream.co/390?aw_0_1st.collectionid%3D2676%26stationId%3D2676%26publisherId%3D210%26k%3D1793000433
 #EXTINF:-1 group-title="Romania" tvg-logo="",Arges Expres FM
@@ -2487,8 +2475,6 @@ https://radio.ascultatare.ro:8000/stream
 https://streaming.shoutcast.com/radio-coresi
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Manele Vechi
 http://b.fmradiomanele.ro:8044/;stream.nsv
-#EXTINF:-1 group-title="Romania" tvg-logo="",Radio Party Bucuresti
-https://ssl.omegahost.ro/8050/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Pro Music
 https://strw3.openstream.co/1421?aw_0_1st.collectionid%3D4573%26stationId%3D4573%26publisherId%3D1445%26k%3D1793053109
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Proton

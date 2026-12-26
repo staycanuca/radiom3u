@@ -375,8 +375,6 @@ https://s10.webradio-hosting.com/proxy/rgmdance/stream
 https://play.webradio-hosting.com:8036/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+GMusic+Relax+Garden&background=random&color=fff&size=128",Radio GMusic Relax Garden
 https://play.webradio-hosting.com:8002/stream/;
-#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Gaga&background=random&color=fff&size=128",Radio Gaga
-http://rc.radiogaga.ro:8000/live?.mp3/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Galaxy+100.6+FM&background=random&color=fff&size=128",Radio Galaxy 100.6 FM
 http://185.128.240.236:8000/galaxy
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Gangsta+Dance&background=random&color=fff&size=128",Radio Gangsta Dance
@@ -527,8 +525,6 @@ http://89.33.243.3:8000/;
 https://live.radiostabilpitesti.eu/9986/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Star+90.2+FM&background=random&color=fff&size=128",Radio Star 90.2 FM
 https://ssl.asculta.live:8310/;
-#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Sud+FM+97.4&background=random&color=fff&size=128",Radio Sud FM 97.4
-http://media.gds.ro:8500/128.mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Super+-+Dance&background=random&color=fff&size=128",Radio Super - Dance
 https://asculta.radiosuper.ro/dance
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Super+-+Party&background=random&color=fff&size=128",Radio Super - Party

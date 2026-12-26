@@ -521,8 +521,6 @@ http://89.33.243.3:8000/;
 https://live.radiostabilpitesti.eu/9986/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Star+90.2+FM&background=random&color=fff&size=128",Radio Star 90.2 FM
 https://ssl.asculta.live:8310/;
-#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Sud+FM+97.4&background=random&color=fff&size=128",Radio Sud FM 97.4
-http://media.gds.ro:8500/128.mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Super+-+Dance&background=random&color=fff&size=128",Radio Super - Dance
 https://asculta.radiosuper.ro/dance
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Super+-+Party&background=random&color=fff&size=128",Radio Super - Party
@@ -551,6 +549,16 @@ http://89.238.227.6:8350/%7CRadio/;
 https://live.radiotop.ro/radio/8000/radio.mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Traditional+Manele&background=random&color=fff&size=128",Radio Traditional Manele
 https://radio.ascultatare.ro/7000/stream
+#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Transilvania+94.1+FM&background=random&color=fff&size=128",Radio Transilvania 94.1 FM
+https://stream2.radiotransilvania.ro/Bistrita
+#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Transilvania+94.5+FM&background=random&color=fff&size=128",Radio Transilvania 94.5 FM
+https://stream2.radiotransilvania.ro/Cluj
+#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Transilvania+94.6+FM&background=random&color=fff&size=128",Radio Transilvania 94.6 FM
+https://stream2.radiotransilvania.ro/Zalau
+#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Transilvania+99+FM&background=random&color=fff&size=128",Radio Transilvania 99 FM
+https://stream2.radiotransilvania.ro/SatuMare
+#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Transilvania+FM+97.2&background=random&color=fff&size=128",Radio Transilvania FM 97.2
+https://stream2.radiotransilvania.ro/Oradea
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Trinitas+88.5&background=random&color=fff&size=128",Radio Trinitas 88.5
 https://live.radiotrinitas.ro:8003/;stream.nsv
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+TukTuk&background=random&color=fff&size=128",Radio TukTuk
