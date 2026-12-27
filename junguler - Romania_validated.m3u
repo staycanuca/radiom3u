@@ -2165,6 +2165,8 @@ https://live.aftech.ro/radio/8010/radio.mp3?n=d7e3142609b4d62ea9d4
 https://radio.underland.team/radio/8000/radio.mp3?n=0162e714dcce88a950e2
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Unique
 http://listen.radiounique.ro:8106/live?n=772dd7fd2fecbad0b0f4
+#EXTINF:-1 group-title="Romania" tvg-logo="",Radio Veselia Folclor
+http://asculta.radioveseliafolclor.com:8232/?n=a63cab65e01653364b4c
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Vestea Buna
 http://c34.radioboss.fm:8175/autodj?n=15179d538fe20584cdd5
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio VIP
@@ -2253,8 +2255,6 @@ http://live.prodjradio.net:8000/?type=http\u0026nocache=4585
 http://radio1manele.no-ip.org:8000/listen.pls?sid=1\u0026title=RADIO%2
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Nebunya
 http://asculta.radionebunya.ro:7575/
-#EXTINF:-1 group-title="Romania" tvg-logo="",tequila fm
-http://necenzurat.radiotequila.ro:7000/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",24 House Radio
 https://strw3.openstream.co/1487?aw_0_1st.collectionid%3D4682%26stationId%3D4682%26publisherId%3D1511%26k%3D1793052320
 #EXTINF:-1 group-title="Romania" tvg-logo="",Ambiento Radio
@@ -2355,6 +2355,8 @@ http://astreaming.ecofm.md:8080/ecoFM
 http://94.130.106.91:8030/radio.mp3?1616999117
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Radeni FM
 https://radio.ascultatare.ro/8585/stream
+#EXTINF:-1 group-title="Romania" tvg-logo="",Radio Oldies Romania
+https://www.radiooldies.ro/listen.m3u
 #EXTINF:-1 group-title="Romania" tvg-logo="",RadioPlay Live Romania
 http://live3.radioplay.ro:8181/stream.nsv
 #EXTINF:-1 group-title="Romania" tvg-logo="",Funky Radio
