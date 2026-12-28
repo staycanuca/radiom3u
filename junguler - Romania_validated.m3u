@@ -603,8 +603,6 @@ http://liderfm.go.ro:8000/stream/1/
 https://radio.ascultatare.ro/8012/stream?
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Stabil Pitesti
 http://radiostabil.zapto.org:9986/stream.nsv
-#EXTINF:-1 group-title="Romania" tvg-logo="",Supersonic Radio
-https://s5.radio.co/s08e5c5875/listen
 #EXTINF:-1 group-title="Romania" tvg-logo="",Supravibe Radio
 https://supraviberadio-radiohosting.radioca.st/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Sweet FM 95.9
@@ -743,6 +741,8 @@ http://live2.radiovip.ro:8969
 http://radiototal.radioca.st/stream/
 #EXTINF:-1 group-title="Romania" tvg-logo="",RadioTaraf Romania
 http://asculta.radiotaraf.com:7100/stream
+#EXTINF:-1 group-title="Romania" tvg-logo="",Radio ZU radio
+https://live4ro.antenaplay.ro/radiozu/radiozu-48000.m3u8
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Lipova radio
 http://asculta.radiolipova.ro:1717/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Ekklesia radio
@@ -2155,8 +2155,6 @@ https://live.radiotop.ro/radio/8000/radio.mp3?1605648477
 https://live.radiotop.ro/radio/8000/radio.mp3?n=3bb0d1be3cb095644554
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Tranquila Manele
 https://live.radiotranquila.net:8032/stream?n=5e107b73a27c2cf278e4
-#EXTINF:-1 group-title="Romania" tvg-logo="",Radio Trapanele
-http://live.radiotrapanele.ro:8132/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Trinitas
 https://live.radiotrinitas.ro:8003/
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Turda
@@ -2221,8 +2219,6 @@ https://live.superfm.ro/stream.mp3
 https://live.superfm.ro/stream.mp3?time=1697692801?n=df619d1e13116d3b883d
 #EXTINF:-1 group-title="Romania" tvg-logo="",Super FM Prahova
 https://asculta.superfmradio.ro:9720/stream?n=e226c3a070896f827722
-#EXTINF:-1 group-title="Romania" tvg-logo="",Supersonic Radio
-https://s5.radio.co/s08e5c5875/listen?n=e629de84d077353c2cf1
 #EXTINF:-1 group-title="Romania" tvg-logo="",Supravibe Radio
 https://supraviberadio-radiohosting.radioca.st/stream?n=2b426166f16152ab9949
 #EXTINF:-1 group-title="Romania" tvg-logo="",Sweet FM Romania
@@ -2255,6 +2251,8 @@ http://live.prodjradio.net:8000/?type=http\u0026nocache=4585
 http://radio1manele.no-ip.org:8000/listen.pls?sid=1\u0026title=RADIO%2
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Nebunya
 http://asculta.radionebunya.ro:7575/
+#EXTINF:-1 group-title="Romania" tvg-logo="",tequila fm
+http://necenzurat.radiotequila.ro:7000/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",24 House Radio
 https://strw3.openstream.co/1487?aw_0_1st.collectionid%3D4682%26stationId%3D4682%26publisherId%3D1511%26k%3D1793052320
 #EXTINF:-1 group-title="Romania" tvg-logo="",Ambiento Radio
@@ -2443,8 +2441,6 @@ https://sonic2-rbx.cloud-center.ro/8004/stream
 https://ssl.radios.show:8050/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Hit Fm Romania Manele
 https://asculta.ascultatare.ro/8989/stream
-#EXTINF:-1 group-title="Romania" tvg-logo="",Radio Stil Manele
-https://mp3.radiostill.ro:8888/stream?type=http&nocache=161
 #EXTINF:-1 group-title="Romania" tvg-logo="",RadioClick
 https://live.radioclick.ro:8008/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Bucovina
