@@ -179,8 +179,6 @@ https://strw3.openstream.co/1421?aw_0_1st.collectionid%3D4573%26stationId%3D4573
 https://air.broadcastinggroup.ro/MegaHit
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio FanFM-RO
 http://radiofanfmro.zapto.org:8585/
-#EXTINF:-1 group-title="Romania" tvg-logo="",Radio AS Petrecere
-http://radioas.radi0.im:8001/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Geta Radio
 https://stream.clever-host.ro/8010/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Alert Manele
@@ -605,8 +603,6 @@ http://radiostabil.zapto.org:9986/stream.nsv
 https://supraviberadio-radiohosting.radioca.st/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Sweet FM 95.9
 https://live.gofm.ro:2000/stream/SWEET/stream.mp3
-#EXTINF:-1 group-title="Romania" tvg-logo="",Teen FM
-https://radio.sonicpanel.ro:8128/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Viva FM Falticeni
 https://cloud.radiosonicpanel.ro:8012/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Viva FM Hârlău
@@ -625,6 +621,8 @@ http://megahitpopular.zapto.org:9000/
 http://89.39.189.21:8889/
 #EXTINF:-1 group-title="Romania" tvg-logo="",RVE Viena pentru mobil
 http://s3.free-shoutcast.com:18202/
+#EXTINF:-1 group-title="Romania" tvg-logo="",Radio Nova Mix
+https://asculta.muzicaok.de:8042/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Blue Romania
 https://asculta.muzicaok.de:8002/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Certitudinea
@@ -811,6 +809,8 @@ https://radio.sonicpanel.ro/8270/stream
 https://streaming.radioholydoctor.com/radio/8000/radio.mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Luc radio
 https://edgex.audioxi.com/RED?1602930454696
+#EXTINF:-1 group-title="Romania" tvg-logo="",RadioDrastick radio
+https://asculta.muzicaok.de:8014/stream?icy=http
 #EXTINF:-1 group-title="Romania" tvg-logo="",Bistrita FM radio
 https://audio-edge-cmc51.fra.h.radiomast.io/66f238bb-8b61-4196-a8c3-28aea07235e8
 #EXTINF:-1 group-title="Romania" tvg-logo="",Rock And More radio
@@ -1493,8 +1493,6 @@ https://mscp2.gazduireradio.ro:8080/;
 https://rocklive.radionoise.ro/9130/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio OM Bun
 https://listen.radioking.com/radio/439625/stream/493772
-#EXTINF:-1 group-title="Romania" tvg-logo="",Radio Orion 91.7 FM
-https://sonic2-rbx.cloud-center.ro/8070/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Pro-B
 https://live.radioprob.ro:8888/;
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Romantic
@@ -2161,6 +2159,8 @@ https://live.aftech.ro/radio/8010/radio.mp3?n=d7e3142609b4d62ea9d4
 https://radio.underland.team/radio/8000/radio.mp3?n=0162e714dcce88a950e2
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Unique
 http://listen.radiounique.ro:8106/live?n=772dd7fd2fecbad0b0f4
+#EXTINF:-1 group-title="Romania" tvg-logo="",Radio Veselia Folclor
+http://asculta.radioveseliafolclor.com:8232/?n=a63cab65e01653364b4c
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Vestea Buna
 http://c34.radioboss.fm:8175/autodj?n=15179d538fe20584cdd5
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio VIP
@@ -2177,6 +2177,8 @@ https://ssl.radios.show:7008/?n=b59ab3400fae9d4b5dc0
 https://f131.rndfnk.com/ard/wdr/1live/live/mp3/128/stream.mp3?aggregator=radio-de&cid=01FBRZTS1K1TCD4KA2YZ1ND8X3&sid=2T3cSRtkw60dpOjyxjls0DLMLYa&token=pOxWkVlW2F3na2qYgiNMiFuhIuGfg3FJXT4TWzVD_60&tvf=kK77yfwjdRdmMTMxLnJuZGZuay5jb20
 #EXTINF:-1 group-title="Romania" tvg-logo="",RadioClick
 http://live.radioclick.ro:8008/?n=4a96d1ffc2477c8b4042
+#EXTINF:-1 group-title="Romania" tvg-logo="",RadioDrastick
+https://asculta.muzicaok.de/radiodrastick/
 #EXTINF:-1 group-title="Romania" tvg-logo="",RadioExclusiv
 https://ssl.radios.show/8026/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",RadioReintregirea Alba Iulia
@@ -2349,6 +2351,8 @@ http://astreaming.ecofm.md:8080/ecoFM
 http://94.130.106.91:8030/radio.mp3?1616999117
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Radeni FM
 https://radio.ascultatare.ro/8585/stream
+#EXTINF:-1 group-title="Romania" tvg-logo="",Radio Oldies Romania
+https://www.radiooldies.ro/listen.m3u
 #EXTINF:-1 group-title="Romania" tvg-logo="",RadioPlay Live Romania
 http://live3.radioplay.ro:8181/stream.nsv
 #EXTINF:-1 group-title="Romania" tvg-logo="",Funky Radio
@@ -2435,6 +2439,8 @@ https://sonic2-rbx.cloud-center.ro/8004/stream
 https://ssl.radios.show:8050/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Hit Fm Romania Manele
 https://asculta.ascultatare.ro/8989/stream
+#EXTINF:-1 group-title="Romania" tvg-logo="",Radio Stil Manele
+https://mp3.radiostill.ro:8888/stream?type=http&nocache=161
 #EXTINF:-1 group-title="Romania" tvg-logo="",RadioClick
 https://live.radioclick.ro:8008/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Bucovina
