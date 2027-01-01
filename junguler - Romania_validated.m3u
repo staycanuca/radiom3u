@@ -179,6 +179,8 @@ https://strw3.openstream.co/1421?aw_0_1st.collectionid%3D4573%26stationId%3D4573
 https://air.broadcastinggroup.ro/MegaHit
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio FanFM-RO
 http://radiofanfmro.zapto.org:8585/
+#EXTINF:-1 group-title="Romania" tvg-logo="",Radio AS Petrecere
+http://radioas.radi0.im:8001/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Geta Radio
 https://stream.clever-host.ro/8010/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Alert Manele
@@ -429,8 +431,6 @@ https://strw3.openstream.co/861?aw_0_1st.collectionid%3D6850%26stationId%3D6850%
 http://strw3.openstream.co/390?aw_0_1st.collectionid%3D2676%26stationId%3D2676%26publisherId%3D210%26k%3D1793102001
 #EXTINF:-1 group-title="Romania" tvg-logo="",Arad FM 102.9
 http://s3.myradiostream.com:7022/listen.mp3
-#EXTINF:-1 group-title="Romania" tvg-logo="",Blue Jazz Radio
-http://stream18.shoutcastsolutions.com:8238/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Fun FM 87.6
 http://18213.live.streamtheworld.com/SAM05AAC080_SC
 #EXTINF:-1 group-title="Romania" tvg-logo="",KISS FM 96.1
@@ -743,8 +743,6 @@ https://live4ro.antenaplay.ro/radiozu/radiozu-48000.m3u8
 http://asculta.radiolipova.ro:1717/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Ekklesia radio
 https://radio.sonicpanel.ro/8056/stream
-#EXTINF:-1 group-title="Romania" tvg-logo="",Super FM Brasov radio
-https://radio.sonicpanel.ro/8028/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Bailesti Oltenia radio
 https://asculta.radiobailesti.ro/bailestifm
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Flora TM - Timișoara radio
@@ -821,6 +819,8 @@ http://interpretul.radiofolclorbuzaufm.ro:8910/stream
 https://radio.duxradio.ro/8002/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Vocea Creștinilor radio
 https://listen.radioking.com/radio/494884/stream/551902
+#EXTINF:-1 group-title="Romania" tvg-logo="",RadioHot radio
+https://asculta.muzicaok.de:10991/
 #EXTINF:-1 group-title="Romania" tvg-logo="",My Love Radio
 https://asculta.muzicaok.de/mylove2021/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Flo Manele radio

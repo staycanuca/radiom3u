@@ -45,8 +45,6 @@ https://mscp1.gazduireradio.ro/cityradio
 https://live.mikeriverra.com:9999/320mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Cross+One+Radio&background=random&color=fff&size=128",Cross One Radio
 https://lb01.bpstream.com:8630/;
-#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=DJ+Radio+Romania&background=random&color=fff&size=128",DJ Radio Romania
-https://stream.djradio.ro/listen/dj_radio_romania/stream.mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Dance+FM&background=random&color=fff&size=128",Dance FM
 https://edge126.rcs-rds.ro/profm/dancefm.mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Dark+Edge+Radio&background=random&color=fff&size=128",Dark Edge Radio
@@ -555,14 +553,6 @@ https://live.radiotop.ro/radio/8000/radio.mp3
 https://radio.ascultatare.ro/7000/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Transilvania+106.1+FM&background=random&color=fff&size=128",Radio Transilvania 106.1 FM
 https://stream2.radiotransilvania.ro/BaiaMare
-#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Transilvania+94.1+FM&background=random&color=fff&size=128",Radio Transilvania 94.1 FM
-https://stream2.radiotransilvania.ro/Bistrita
-#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Transilvania+94.5+FM&background=random&color=fff&size=128",Radio Transilvania 94.5 FM
-https://stream2.radiotransilvania.ro/Cluj
-#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Transilvania+94.6+FM&background=random&color=fff&size=128",Radio Transilvania 94.6 FM
-https://stream2.radiotransilvania.ro/Zalau
-#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Transilvania+FM+97.2&background=random&color=fff&size=128",Radio Transilvania FM 97.2
-https://stream2.radiotransilvania.ro/Oradea
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Trinitas+88.5&background=random&color=fff&size=128",Radio Trinitas 88.5
 https://live.radiotrinitas.ro:8003/;stream.nsv
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+TukTuk&background=random&color=fff&size=128",Radio TukTuk
@@ -731,8 +721,6 @@ https://s7.everestcast.com:6805/stream
 https://stream.radio.co/sedf8bacc9/listen
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Vibe+FM+92.1&background=random&color=fff&size=128",Vibe FM 92.1
 https://astreaming.vibefm.ro:8443/vibe_ro64
-#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Virgin+Radio+FM+100.2&background=random&color=fff&size=128",Virgin Radio FM 100.2
-https://astreaming.edi.ro:8443/VirginRadio_aac
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Viva+FM+Boto%C8%99ani&background=random&color=fff&size=128",Viva FM Botoșani
 https://cloud.radiosonicpanel.ro:8006/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Viva+FM+Iasi&background=random&color=fff&size=128",Viva FM Iasi
