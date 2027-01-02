@@ -225,8 +225,6 @@ https://sp.streams.ovh/8006/live
 http://nashe1.hostingradio.ru/best-128.mp3?vvv223
 #EXTINF:-1 group-title="Romania" tvg-logo="",Marionet Radio
 https://stream.clever-host.ro/8006/stream
-#EXTINF:-1 group-title="Romania" tvg-logo="",DJ Radio Romania
-https://stream.djradio.ro/listen/dj_radio_romania/stream.mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="",Play Radio 91.6
 http://live.playradio.org:9090/FMHD
 #EXTINF:-1 group-title="Romania" tvg-logo="",YOU FM Romania
@@ -527,8 +525,6 @@ https://strw3.openstream.co/1487?aw_0_1st.collectionid%3D4682%26stationId%3D4682
 http://89.39.189.53:8000/
 #EXTINF:-1 group-title="Romania" tvg-logo="",Calibru Fm
 https://radio.ascultatare.ro/8058/stream
-#EXTINF:-1 group-title="Romania" tvg-logo="",Center Deejay Radio
-https://stream.djradio.ro/listen/dj_radio_romania/aac
 #EXTINF:-1 group-title="Romania" tvg-logo="",Cozy FM
 https://live.cozyfm.ro:8010/live
 #EXTINF:-1 group-title="Romania" tvg-logo="",Crazy Radio
@@ -897,6 +893,8 @@ https://asculta.radioxtream.com/8022/stream
 https://live.rockfm.ro/hard.rock
 #EXTINF:-1 group-title="Romania" tvg-logo="",Magic Party Mix by Magic FM Romania
 https://live.magicfm.ro/magic.party.mix
+#EXTINF:-1 group-title="Romania" tvg-logo="",Info Romania
+https://radio.sonicpanel.ro/8010/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio SunLove Romania
 https://live.radiosun.ro/sunlove
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio SunDance Romania
@@ -1321,8 +1319,6 @@ https://a5.asurahosting.com:7120/radio.mp3
 http://88.198.70.25:8894/
 #EXTINF:-1 group-title="Romania" tvg-logo="",Focus FM
 http://live.focusfm.ro:8000/focusfmhigh.ogg.m3u
-#EXTINF:-1 group-title="Romania" tvg-logo="",DJ Radio Romania
-https://stream.djradio.ro/radio/8000/stream.mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="",Rádió KoKo
 https://az10.yesstreaming.net:8210/radiokoko.mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Flo Manele
@@ -2473,6 +2469,8 @@ https://radio.ascultatare.ro:8000/stream
 https://streaming.shoutcast.com/radio-coresi
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Manele Vechi
 http://b.fmradiomanele.ro:8044/;stream.nsv
+#EXTINF:-1 group-title="Romania" tvg-logo="",Radio Party Bucuresti
+https://ssl.omegahost.ro/8050/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Pro Music
 https://strw3.openstream.co/1421?aw_0_1st.collectionid%3D4573%26stationId%3D4573%26publisherId%3D1445%26k%3D1793053109
 #EXTINF:-1 group-title="Romania" tvg-logo="",Radio Proton

@@ -41,8 +41,6 @@ https://edge126.rcs-rds.ro/profm/chillfm.mp3
 https://mscp5.gazduireradio.ro:1270/stream/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=City+R%C3%A1di%C3%B3&background=random&color=fff&size=128",City Rádió
 https://mscp1.gazduireradio.ro/cityradio
-#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=ClubMix+Radio&background=random&color=fff&size=128",ClubMix Radio
-https://live.mikeriverra.com:9999/320mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Cross+One+Radio&background=random&color=fff&size=128",Cross One Radio
 https://lb01.bpstream.com:8630/;
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Dance+FM&background=random&color=fff&size=128",Dance FM
@@ -553,6 +551,8 @@ https://live.radiotop.ro/radio/8000/radio.mp3
 https://radio.ascultatare.ro/7000/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Transilvania+106.1+FM&background=random&color=fff&size=128",Radio Transilvania 106.1 FM
 https://stream2.radiotransilvania.ro/BaiaMare
+#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Transilvania+94.1+FM&background=random&color=fff&size=128",Radio Transilvania 94.1 FM
+https://stream2.radiotransilvania.ro/Bistrita
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+Trinitas+88.5&background=random&color=fff&size=128",Radio Trinitas 88.5
 https://live.radiotrinitas.ro:8003/;stream.nsv
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Radio+TukTuk&background=random&color=fff&size=128",Radio TukTuk
@@ -711,8 +711,6 @@ https://stream.terrafm.ro/stream
 https://stream4.srr.ro:8443/timisoara-fm
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=UBB+Radio&background=random&color=fff&size=128",UBB Radio
 http://stream.radio.ubbcluj.ro:8000/ubb.mp3
-#EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Upit+Radio&background=random&color=fff&size=128",Upit Radio
-https://cupitradio.duckdns.org:4443/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=Urban+FM+92.7&background=random&color=fff&size=128",Urban FM 92.7
 https://urbanfm.ro:8777/live
 #EXTINF:-1 group-title="Romania" tvg-logo="https://ui-avatars.com/api/?name=UrbanUP+Radio&background=random&color=fff&size=128",UrbanUP Radio
